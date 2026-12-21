@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "title": "Piyush Jain — Interactive AI Portfolio",
+    "description": "Piyush Jain — AI engineering meets fintech leadership. Interactive portfolio with a live RAG-style demo over his profile: KnowledgeStore, GreekNN neural-network risk, market risk platforms, and building technology since 2010."
+  },
+  "person": {
+    "name": "Piyush Jain",
+    "initials": "PJ",
+    "location": "Singapore",
+    "role": "Tech Lead",
+    "since": "Building technology since 2010"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/piyush-jain-7047361a",
+    "githubKnowledgeStore": "https://github.com/piyush-personalProject/faq-rag-assistant",
+    "githubGreekNN": "https://github.com/piyush-personalProject/greek-nn"
+  },
+  "contact": {
+    "email": "piyushvick@gmail.com",
+    "whatsapp": "+6587980844",
+    "whatsappDisplay": "+65 8798 0844",
+    "emailSubject": "Opportunity / collaboration — via your AI portfolio",
+    "whatsappText": "Hi Piyush, I saw your AI portfolio and would like to connect."
+  },
+  "nav": [
+    {
+      "label": "AI twin",
+      "href": "#ask"
+    },
+    {
+      "label": "How it's built",
+      "href": "#how-built"
+    },
+    {
+      "label": "Code",
+      "href": "#code-walkthrough"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    }
+  ],
+  "hero": {
+    "eyebrowHtml": "Singapore <span class=\"sep\">/</span> Tech Lead <span class=\"sep\">/</span> Building technology since 2010",
+    "headlineHtml": "Piyush Jain <span class=\"thin\">builds <span class=\"accent\">AI</span> for</span> markets<span class=\"accent\">.</span>",
+    "roleHtml": "AI engineering meets <em>fintech leadership</em> — RAG systems that check their own answers, and risk platforms that move real money.",
+    "lede": "I lead a market risk team at Standard Chartered across FX, commodities, precious metals and rates — and I build privacy-first GenAI — a self-healing RAG assistant with LangGraph quality gates — plus GreekNN, a neural-network risk engine that turns market news into Greeks impact. Don't take my word for it — ask the demo below.",
+    "systemCard": {
+      "headLeft": "Live on this page",
+      "headRight": "RAG PIPELINE",
+      "steps": [
+        {
+          "title": "Hybrid retrieval",
+          "bodyHtml": "Keyword <span class=\"mono\">BM25</span> + semantic matching over a curated profile knowledge base."
+        },
+        {
+          "title": "Reranking",
+          "bodyHtml": "Top candidates rescored so the most relevant source leads the answer."
+        },
+        {
+          "title": "Grounded generation",
+          "bodyHtml": "Answers composed only from retrieved sources — with citations you can inspect."
+        },
+        {
+          "title": "Self-check",
+          "bodyHtml": "A LangGraph-style quality gate verifies grounding before anything is shown."
+        }
+      ]
+    },
+    "stats": [
+      {
+        "numHtml": "15,000",
+        "label": "daily risk batches processed on the platform I lead"
+      },
+      {
+        "numHtml": "$2M<span class=\"unit\">+</span>",
+        "label": "saved by replacing vendor products with an in-house risk compute engine"
+      },
+      {
+        "numHtml": "2h<span class=\"unit\">→</span>45m",
+        "label": "computation time after caching, AWS planning and threading work"
+      },
+      {
+        "numHtml": "$250M",
+        "label": "AUM supported by the in-house risk engine at Standard Chartered"
+      }
+    ]
+  },
+  "ask": {
+    "index": "01",
+    "heading": "Ask my AI twin",
+    "subHtml": "This is the portfolio demonstrating itself. Ask about my AI work, market risk platforms or leadership — every answer is <strong>retrieved from my actual profile</strong>, reranked, cited and self-checked in front of you. Ask something outside it and it will say so instead of inventing an answer.",
+    "panelTitle": "Piyush's AI twin",
+    "panelSub": "Grounded in his CV, LinkedIn, KnowledgeStore and GreekNN",
+    "inputLabel": "Ask a question about Piyush",
+    "placeholder": "Ask about RAG, market risk, leadership…",
+    "traceTitle": "Pipeline trace",
+    "traceSub": "What happens between your question and the answer",
+    "traceSteps": [
+      {
+        "step": "retrieve",
+        "title": "Hybrid retrieval",
+        "bodyHtml": "<span class=\"mono\">BM25</span> keyword + semantic-style matching over <span class=\"mono\" id=\"kbSize\">—</span> knowledge chunks."
+      },
+      {
+        "step": "rerank",
+        "title": "Reranking",
+        "bodyHtml": "Candidates rescored on relevance, title match and coverage."
+      },
+      {
+        "step": "generate",
+        "title": "Grounded generation",
+        "bodyHtml": "Answer composed strictly from the top sources, with citations."
+      },
+      {
+        "step": "check",
+        "title": "Quality self-check",
+        "bodyHtml": "LangGraph-style gate: is every claim traceable to a source?"
+      }
+    ],
+    "sourcesEmpty": "Ask a question and the sources behind the answer will appear here, ranked with relevance scores.",
+    "noteHtml": "Honest small print: this v1 demo runs <span class=\"mono\">entirely in your browser</span> over a curated knowledge base built from my CV, LinkedIn and GitHub projects — no API keys, no data leaves the page, which is rather the point of my privacy-first approach. <a href=\"#how-built\">How this twin is built</a> breaks down each stage, and where it stops short of the production KnowledgeStore system.",
+    "suggestions": [
+      "How does your self-healing RAG work?",
+      "What is GreekNN?",
+      "What AI skills do you have?",
+      "Tell me about your market risk platform",
+      "What impact have you delivered?",
+      "How do you lead teams?",
+      "Why privacy-first AI?"
+    ],
+    "welcomeHtml": "<p>Hi — I'm Piyush's AI twin, grounded in his CV, LinkedIn, KnowledgeStore and GreekNN. Ask me anything about his work and watch the pipeline trace: retrieval, reranking, grounded generation, self-check. If it's not in his profile, I'll say so.</p>",
+    "autoQuestion": "How does your self-healing RAG work?",
+    "refusalHtml": "<p>That isn't in Piyush's profile knowledge base, so I won't invent an answer — that's exactly the behaviour his self-healing RAG is designed to enforce.</p><p>Try asking about his <strong>AI work</strong>, <strong>market risk platform</strong>, <strong>impact</strong> or <strong>leadership</strong> — or tap a suggestion below.</p>",
+    "sourcesEmptyHtml": "No source cleared the grounding threshold for that question — so no answer was generated. Ask about Piyush's AI work, risk platforms, impact or leadership instead."
+  },
+  "howBuilt": {
+    "html": "<section id=\"how-built\" aria-labelledby=\"how-h\">\n  <div class=\"wrap\">\n    <div class=\"sec-head\"><span class=\"sec-index\">02</span><h2 id=\"how-h\">How this twin is built</h2></div>\n    <p class=\"sec-sub\">No smoke and mirrors: the twin above is a working miniature of the KnowledgeStore pattern — <strong>retrieve, rerank, generate, self-check</strong> — rebuilt to run entirely in your browser. Here is each stage, what it actually does, and where this v1 deliberately stops short of the production system.</p>\n\n    <div class=\"build-grid\">\n      <ol class=\"build-flow\">\n        <li class=\"bstep\">\n          <span class=\"node\">1</span>\n          <div>\n            <h3>Knowledge base</h3>\n            <p>My CV, LinkedIn and GitHub projects, curated by hand into <strong>18 tagged knowledge chunks</strong> — roles, projects, skills and impact numbers, each labelled with its source. Private contact details were deliberately excluded, so there is nothing in the base the twin could leak.</p>\n            <div class=\"bchips\"><span class=\"bchip\">18 chunks</span><span class=\"bchip\">roles · projects · skills · impact</span><span class=\"bchip\">source-tagged</span></div>\n          </div>\n        </li>\n        <li class=\"bstep\">\n          <span class=\"node\">2</span>\n          <div>\n            <h3>Hybrid retrieval, in the browser</h3>\n            <p>Every question is scored against all 18 chunks two ways at once: <strong>keyword matching</strong> with BM25-style term weighting, plus <strong>concept/tag matching</strong> through synonym expansion — so “risk platform” and “VaR reporting” both find the right material. It mirrors the BM25 + semantic pairing in production KnowledgeStore.</p>\n            <div class=\"bchips\"><span class=\"bchip\">BM25-style weighting</span><span class=\"bchip\">synonym expansion</span><span class=\"bchip\">all chunks scored</span></div>\n          </div>\n        </li>\n        <li class=\"bstep\">\n          <span class=\"node\">3</span>\n          <div>\n            <h3>Reranking</h3>\n            <p>The top candidates are rescored on title match and term coverage, then reordered — you can watch ranks change in the pipeline trace. The winners are shown as <strong>source cards with relevance scores</strong>, so the evidence behind an answer is never hidden.</p>\n            <div class=\"bchips\"><span class=\"bchip\">title + coverage boost</span><span class=\"bchip\">source cards</span><span class=\"bchip\">relevance %</span></div>\n          </div>\n        </li>\n        <li class=\"bstep\">\n          <span class=\"node\">4</span>\n          <div>\n            <h3>Grounded generation</h3>\n            <p>The answer is composed <strong>only from the top one or two retrieved chunks</strong>, with citations — <span class=\"mono\">[1]</span>, <span class=\"mono\">[2]</span> — pointing at the source cards. There is no free-form model inventing facts about me; if it isn't in a chunk, it isn't in the answer.</p>\n            <div class=\"bchips\"><span class=\"bchip\">top 1–2 chunks only</span><span class=\"bchip\">cited claims</span><span class=\"bchip\">no free-form invention</span></div>\n          </div>\n        </li>\n        <li class=\"bstep gate\">\n          <span class=\"node\">5</span>\n          <div>\n            <h3>Quality gate / self-check</h3>\n            <p>A confidence score is derived from retrieval strength and the margin over the runner-up. Below the grounding threshold, the twin <strong>refuses — “that isn't in Piyush's profile”</strong> — rather than hallucinating. Refusing well is the feature, not a failure mode.</p>\n            <div class=\"bchips\"><span class=\"bchip\">confidence score</span><span class=\"bchip\">grounding threshold</span><span class=\"bchip\">refuses, doesn't invent</span></div>\n          </div>\n        </li>\n        <li class=\"bstep\">\n          <span class=\"node\">6</span>\n          <div>\n            <h3>Privacy &amp; hosting</h3>\n            <p>The whole pipeline runs <strong>in the visitor's browser</strong>: no server, no API keys, no data leaves the page. That isn't a limitation dressed up as a virtue — it's the same privacy-first constraint KnowledgeStore was designed for, applied to this page.</p>\n            <div class=\"bchips\"><span class=\"bchip\">in-browser</span><span class=\"bchip\">no server</span><span class=\"bchip\">no API keys</span></div>\n          </div>\n        </li>\n      </ol>\n\n      <aside class=\"build-side\">\n        <div class=\"panel side-panel\" aria-label=\"Tested behaviour of the twin\">\n          <h3>Tested behaviour</h3>\n          <p class=\"side-sub\">Real runs against the twin above — try them and watch the trace.</p>\n          <div class=\"test-row\">\n            <div class=\"test-top\"><span class=\"test-q\">“How does your self-healing RAG work?”</span><span class=\"verdict ok\">answered</span></div>\n            <div class=\"score-row\"><span>confidence</span><span class=\"score-bar\"><span class=\"score-fill\" style=\"width:97%\"></span></span><span class=\"score-val\">97%</span></div>\n          </div>\n          <div class=\"test-row\">\n            <div class=\"test-top\"><span class=\"test-q\">“What impact have you delivered?”</span><span class=\"verdict ok\">answered</span></div>\n            <div class=\"score-row\"><span>confidence</span><span class=\"score-bar\"><span class=\"score-fill\" style=\"width:72%\"></span></span><span class=\"score-val\">72%</span></div>\n          </div>\n          <div class=\"test-row\">\n            <div class=\"test-top\"><span class=\"test-q\">“What is his favourite food?”</span><span class=\"verdict refused\">refused</span></div>\n            <div class=\"score-row\"><span>confidence</span><span class=\"score-bar\"><span class=\"score-fill low\" style=\"width:10%\"></span></span><span class=\"score-val low\">10%</span></div>\n            <p class=\"test-note\">Not in the profile — so it says so, instead of making something up.</p>\n          </div>\n        </div>\n\n        <div class=\"panel side-panel\" aria-label=\"This page compared with production KnowledgeStore\">\n          <h3>This page (v1) vs KnowledgeStore (production)</h3>\n          <p class=\"side-sub\">Same pattern, different machinery. Knowing exactly where the miniature ends is part of the engineering.</p>\n          <div class=\"vs-table\">\n            <div class=\"vs-row vs-head\"><span></span><span class=\"vs-here\">Here · v1</span><span class=\"vs-prod\">KnowledgeStore</span></div>\n            <div class=\"vs-row\"><span class=\"vs-lbl\">Retrieval</span><span>Keyword + concept matching in JavaScript</span><span>BM25 + FAISS over HuggingFace embeddings</span></div>\n            <div class=\"vs-row\"><span class=\"vs-lbl\">Generation</span><span>Composed from retrieved chunks</span><span>Local gpt2-medium, context only</span></div>\n            <div class=\"vs-row\"><span class=\"vs-lbl\">Quality gate</span><span>Confidence threshold → refuse</span><span>LangGraph loop, regenerate up to 3 attempts</span></div>\n            <div class=\"vs-row\"><span class=\"vs-lbl\">Interface</span><span>This page</span><span>Flask API + MCP for other AI tools</span></div>\n            <div class=\"vs-row\"><span class=\"vs-lbl\">Privacy</span><span>In-browser, no keys</span><span>Offline, no cloud, no keys</span></div>\n          </div>\n          <p class=\"phase2\"><strong>Phase 2:</strong> deploy the real KnowledgeStore backend and connect this twin to it — so the demo stops being a miniature of the system and becomes the system, live.</p>\n          <a class=\"btn btn-ghost\" href=\"https://github.com/piyush-personalProject/faq-rag-assistant\" target=\"_blank\" rel=\"noopener\">\n            <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>\n            Read the KnowledgeStore code ↗\n          </a>\n        </div>\n      </aside>\n    </div>\n  </div>\n</section>\n"
+  },
+  "walkthrough": {
+    "html": "<section id=\"code-walkthrough\" aria-labelledby=\"code-h\">\n  <div class=\"wrap\">\n    <div class=\"sec-head\"><span class=\"sec-index\">03</span><h2 id=\"code-h\">Engineers' code walkthrough</h2></div>\n    <p class=\"sec-sub\">For engineers: the actual machinery behind the twin, function by function — data model, scoring formulas, constants and thresholds, condensed from the source of this page. The whole portfolio is <strong>one static <span class=\"mono\" style=\"color:var(--teal)\">index.html</span></strong>: no server, no database, no API keys, no framework, no build step. The twin's engine is a single classic script at the end of the file, so it runs instantly in any visitor's browser and nothing leaves the page.</p>\n\n    <div class=\"walk-stats\" aria-label=\"Codebase at a glance\">\n      <div class=\"metric-tile\"><div class=\"m-num\">1<span class=\"unit\"> file</span></div><div class=\"m-lbl\">self-contained index.html — markup, styles and engine</div></div>\n      <div class=\"metric-tile\"><div class=\"m-num\">18<span class=\"unit\"> chunks</span></div><div class=\"m-lbl\">hand-curated knowledge-base entries in the KB array</div></div>\n      <div class=\"metric-tile\"><div class=\"m-num\">52<span class=\"unit\"> keys</span></div><div class=\"m-lbl\">synonym / concept expansions in the SYNONYMS map</div></div>\n      <div class=\"metric-tile\"><div class=\"m-num\">0<span class=\"unit\"> calls</span></div><div class=\"m-lbl\">network requests, API keys or model calls at answer time</div></div>\n    </div>\n\n    <div class=\"probes\">\n      <span class=\"probes-lbl\">Run it live →</span>\n      <button type=\"button\" class=\"chip probe-btn\" data-q=\"How does your self-healing RAG work?\">Flagship: self-healing RAG</button>\n      <button type=\"button\" class=\"chip probe-btn\" data-q=\"How does GreekNN use FinBERT for news-driven risk?\">Phrase bonuses: GreekNN + FinBERT</button>\n      <button type=\"button\" class=\"chip probe-btn\" data-q=\"What is his favourite food?\">Refusal: favourite food</button>\n    </div>\n\n    <div class=\"walk-steps\">\n      <article class=\"wstep\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">1</span><h3>The knowledge base is data, not a model</h3><span class=\"fn\">var KB</span></div>\n          <p>Everything the twin can say lives in one array, <span class=\"mono\">KB</span> — <strong>18 hand-curated chunks</strong> covering the overview, self-healing RAG, hybrid search, privacy/MCP, GreekNN, the news-risk pipeline, market risk, impact, leadership, regulatory work, each employer, engineering, entity resolution and contact.</p>\n          <ul>\n            <li><span class=\"mono\">keywords</span> — the retrieval surface, weighted heaviest at index time.</li>\n            <li><span class=\"mono\">snippet</span> + <span class=\"mono\">from</span> — what the source card shows, with provenance.</li>\n            <li><span class=\"mono\">answer</span> — pre-written prose, composed verbatim into replies.</li>\n            <li>No phone or email anywhere in the base — there is nothing to leak.</li>\n          </ul>\n        </div>\n        <pre class=\"code\"><span class=\"tok-c\">// one of 18 chunks — schema is identical for all</span>\n{\n  id: <span class=\"tok-s\">\"self-healing\"</span>,\n  title: <span class=\"tok-s\">\"Self-healing RAG — KnowledgeStore\"</span>,\n  from: <span class=\"tok-s\">\"LinkedIn · GitHub\"</span>,\n  keywords: <span class=\"tok-s\">\"langgraph quality gate regenerate\n             faithfulness hallucination …\"</span>,\n  snippet: <span class=\"tok-s\">\"LangGraph quality checks score each\n            answer; low scores regenerate.\"</span>,\n  answer: <span class=\"tok-s\">\"KnowledgeStore is my &lt;strong&gt;self-\n           healing RAG&lt;/strong&gt; assistant…\"</span>\n}</pre>\n      </article>\n\n      <article class=\"wstep\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">2</span><h3>Normalise, then expand concepts</h3><span class=\"fn\">tokenize() · expandTerms()</span></div>\n          <p><span class=\"mono\">tokenize()</span> lowercases, splits hyphens (so “self-healing” matches “self healing”), extracts word tokens and strips a stopword list. <span class=\"mono\">expandTerms()</span> then adds synonym/concept expansions from the 52-key <span class=\"mono\">SYNONYMS</span> map — <strong>original terms weigh 1, expansions weigh 0.55</strong>.</p>\n          <p>This is the “semantic-style” half of the hybrid: <em>hallucinate → faithfulness, accuracy, quality</em>; <em>greeks → delta, gamma, vega…</em>. To be precise about it: <strong>there are no embeddings and no vector search on this page</strong> — that machinery lives in production KnowledgeStore.</p>\n        </div>\n        <pre class=\"code\"><span class=\"tok-k\">function</span> <span class=\"tok-f\">tokenize</span>(text){\n  <span class=\"tok-k\">return</span> (text.toLowerCase()\n    .replace(/-/g, <span class=\"tok-s\">\" \"</span>)\n    .match(/[a-z0-9][a-z0-9+]*/g) || [])\n    .filter(<span class=\"tok-k\">function</span>(t){\n      <span class=\"tok-k\">return</span> t.length &gt; <span class=\"tok-n\">1</span> &amp;&amp; !STOP[t];\n    });\n}\n<span class=\"tok-c\">// expandTerms: originals weight 1,</span>\n<span class=\"tok-c\">// synonym expansions weight 0.55, deduped</span>\nSYNONYMS = {\n  hallucinate: [<span class=\"tok-s\">\"faithfulness\"</span>, <span class=\"tok-s\">\"accuracy\"</span>,\n                <span class=\"tok-s\">\"quality\"</span>, <span class=\"tok-s\">\"regenerate\"</span>],\n  greeks: [<span class=\"tok-s\">\"delta\"</span>, <span class=\"tok-s\">\"gamma\"</span>, <span class=\"tok-s\">\"vega\"</span>,\n           <span class=\"tok-s\">\"theta\"</span>, <span class=\"tok-s\">\"rho\"</span>, <span class=\"tok-s\">\"greeknn\"</span>], …\n}</pre>\n      </article>\n\n      <article class=\"wstep\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">3</span><h3>A field-weighted index, built once at load</h3><span class=\"fn\">CHUNK_TERMS · DF · idf()</span></div>\n          <p>Before the first question, each chunk is indexed into a term-weight map. Fields are weighted by how deliberately they were authored: <strong>keywords ×3, title ×2.5, snippet ×1.2, answer text ×0.7</strong> (HTML stripped first). Document frequencies across the 18 chunks feed a smoothed IDF, with a <span class=\"mono\">+0.35</span> floor so even common terms contribute a little rather than vanishing.</p>\n        </div>\n        <pre class=\"code\">add(chunk.keywords, <span class=\"tok-n\">3</span>);    <span class=\"tok-c\">// authored for retrieval</span>\nadd(chunk.title,    <span class=\"tok-n\">2.5</span>);\nadd(chunk.snippet,  <span class=\"tok-n\">1.2</span>);\nadd(chunk.answer.replace(/&lt;[^&gt;]+&gt;/g, <span class=\"tok-s\">\" \"</span>), <span class=\"tok-n\">0.7</span>);\n\n<span class=\"tok-k\">function</span> <span class=\"tok-f\">idf</span>(term){\n  <span class=\"tok-k\">var</span> df = DF[term] || <span class=\"tok-n\">0</span>;\n  <span class=\"tok-k\">return</span> Math.log(<span class=\"tok-n\">1</span> + (KB.length - df + <span class=\"tok-n\">0.5</span>)\n                        / (df + <span class=\"tok-n\">0.5</span>)) + <span class=\"tok-n\">0.35</span>;\n}</pre>\n      </article>\n\n      <article class=\"wstep\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">4</span><h3>Retrieval: BM25-style scoring over all 18</h3><span class=\"fn\">retrieve()</span></div>\n          <p>Every chunk is scored against the expanded query — at 18 chunks, exhaustive scoring beats an inverted index for simplicity and still lands in single-digit milliseconds. The per-term contribution is classic BM25 shape: <span class=\"mono\">weight × idf × tf/(tf+2.2)</span>, so repeated terms saturate instead of dominating. <span class=\"mono\">matched</span> counts only original (unexpanded) terms — it later gates grounding and coverage.</p>\n          <p>On top sit <strong>hardcoded phrase bonuses</strong> for known intents. They're unglamorous and completely transparent — the honest miniature equivalent of intent routing.</p>\n        </div>\n        <pre class=\"code\">expanded.forEach(<span class=\"tok-k\">function</span>(e){\n  <span class=\"tok-k\">var</span> tf = weights[e.term];\n  <span class=\"tok-k\">if</span>(tf){\n    score += e.weight * idf(e.term)\n             * (tf / (tf + <span class=\"tok-n\">2.2</span>));\n    <span class=\"tok-k\">if</span>(e.weight === <span class=\"tok-n\">1</span>) matched++;\n  }\n});\n<span class=\"tok-c\">// phrase bonuses for known intents</span>\n<span class=\"tok-k\">if</span>(q.indexOf(<span class=\"tok-s\">\"greeknn\"</span>) &gt; -<span class=\"tok-n\">1</span>\n   &amp;&amp; chunk.id === <span class=\"tok-s\">\"greeknn\"</span>)  score += <span class=\"tok-n\">3.0</span>;\n<span class=\"tok-k\">if</span>(q.indexOf(<span class=\"tok-s\">\"finbert\"</span>) &gt; -<span class=\"tok-n\">1</span>\n   &amp;&amp; chunk.id === <span class=\"tok-s\">\"news-risk\"</span>) score += <span class=\"tok-n\">3.0</span>;\n<span class=\"tok-k\">if</span>(q.indexOf(<span class=\"tok-s\">\"privacy\"</span>) &gt; -<span class=\"tok-n\">1</span>\n   &amp;&amp; chunk.id === <span class=\"tok-s\">\"privacy-mcp\"</span>) score += <span class=\"tok-n\">2.6</span>;</pre>\n      </article>\n\n      <article class=\"wstep\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">5</span><h3>Reranking the top 6</h3><span class=\"fn\">rerank()</span></div>\n          <p>The six best retrieval candidates are rescored with a multiplier rewarding <strong>title hits</strong> and <strong>query-term coverage</strong>: <span class=\"mono\">1 + 0.22×titleHits + 0.35×coverage</span>. Each result keeps its <span class=\"mono\">retrievalRank</span>, which is why the source cards can show <em>retrieval rank #3 → reranked #1</em> — you watch reranking actually change the order, not just claim to.</p>\n        </div>\n        <pre class=\"code\"><span class=\"tok-k\">var</span> scored = results.slice(<span class=\"tok-n\">0</span>, <span class=\"tok-n\">6</span>)\n  .map(<span class=\"tok-k\">function</span>(r, pos){\n    <span class=\"tok-k\">var</span> titleHits = qTerms.filter(<span class=\"tok-k\">function</span>(t){\n      <span class=\"tok-k\">return</span> titleTerms.indexOf(t) &gt; -<span class=\"tok-n\">1</span>;\n    }).length;\n    <span class=\"tok-k\">var</span> coverage = r.matched / r.qTerms;\n    <span class=\"tok-k\">var</span> rerankScore = r.score *\n      (<span class=\"tok-n\">1</span> + <span class=\"tok-n\">0.22</span>*titleHits + <span class=\"tok-n\">0.35</span>*coverage);\n    <span class=\"tok-k\">return</span> { …, retrievalRank: pos + <span class=\"tok-n\">1</span> };\n  });\nscored.sort(<span class=\"tok-k\">function</span>(a, b){\n  <span class=\"tok-k\">return</span> b.rerankScore - a.rerankScore; });</pre>\n      </article>\n\n      <article class=\"wstep gate\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">6</span><h3>Generation + the quality gate</h3><span class=\"fn\">ask() · confidencePct()</span></div>\n          <p>No LLM writes text here. If the top chunk clears the <strong>grounding threshold</strong> — reranked score <span class=\"mono\">≥ 1.7</span> and at least one original term matched — the answer is assembled <strong>verbatim</strong> from that chunk's pre-written answer, cited <span class=\"mono\">[1]</span>. A second chunk joins as <span class=\"mono\">[2]</span> only if it scores at least <strong>58% of the top</strong> (and ≥ 1.4).</p>\n          <p>Below threshold, the twin <strong>refuses</strong> with a fixed message and caps confidence at 38% — that's why “favourite food” gets declined instead of hallucinated. Confidence itself is a saturation curve over the top score plus a margin bonus over the runner-up, capped at 97% — never a theatrical 100.</p>\n        </div>\n        <pre class=\"code\"><span class=\"tok-k\">var</span> grounded = top\n  &amp;&amp; top.rerankScore &gt;= <span class=\"tok-n\">1.7</span>\n  &amp;&amp; top.matched &gt;= <span class=\"tok-n\">1</span>;\n\nusedCount = (second\n  &amp;&amp; second.rerankScore &gt;= <span class=\"tok-n\">0.58</span> * top.rerankScore\n  &amp;&amp; second.rerankScore &gt;= <span class=\"tok-n\">1.4</span>) ? <span class=\"tok-n\">2</span> : <span class=\"tok-n\">1</span>;\n\n<span class=\"tok-k\">function</span> <span class=\"tok-f\">confidencePct</span>(top, second){\n  <span class=\"tok-k\">var</span> base = <span class=\"tok-n\">1</span> - Math.exp(-top / <span class=\"tok-n\">5.2</span>);\n  <span class=\"tok-k\">var</span> margin = second &gt; <span class=\"tok-n\">0</span>\n    ? Math.min(<span class=\"tok-n\">0.12</span>, (top-second)/top * <span class=\"tok-n\">0.15</span>)\n    : <span class=\"tok-n\">0.1</span>;\n  <span class=\"tok-k\">return</span> Math.min(<span class=\"tok-n\">97</span>,\n    Math.round(<span class=\"tok-n\">100</span> * Math.min(<span class=\"tok-n\">1</span>, base + margin)));\n}\n<span class=\"tok-c\">// refusal path: conf capped at 38</span></pre>\n      </article>\n\n      <article class=\"wstep\">\n        <div>\n          <div class=\"wstep-head\"><span class=\"node\">7</span><h3>The trace: real timing, staged pacing</h3><span class=\"fn\">ask() · setStep()</span></div>\n          <p><span class=\"mono\">ask()</span> runs the four stages in sequence, locking input while busy. The retrieval time in the trace is <strong>real</strong> — measured with <span class=\"mono\">performance.now()</span> around <span class=\"mono\">retrieve()</span> (the auto-run flagship question retrieves its candidates in a few milliseconds). The pauses between stages — 520 / 520 / 640 / 560&nbsp;ms — are deliberate pacing so a human can follow the pipeline; <span class=\"mono\">prefers-reduced-motion</span> collapses them to ≤40&nbsp;ms.</p>\n          <p>User text and source fields are HTML-escaped before rendering; only the authored chunk answers are inserted as markup. On load, the twin auto-runs “How does your self-healing RAG work?” so the first thing a visitor sees is the pipeline working.</p>\n        </div>\n        <pre class=\"code\"><span class=\"tok-k\">var</span> t0 = performance.now();\n<span class=\"tok-k\">var</span> retrieved = retrieve(question);\n<span class=\"tok-k\">var</span> elapsed = Math.max(<span class=\"tok-n\">0.1</span>,\n              performance.now() - t0);\n<span class=\"tok-k\">await</span> sleep(<span class=\"tok-n\">520</span>); <span class=\"tok-c\">// pacing, not compute</span>\nsetStep(<span class=\"tok-s\">\"retrieve\"</span>, <span class=\"tok-s\">\"done\"</span>,\n  candidates + <span class=\"tok-s\">\" candidates · \"</span>\n  + elapsed.toFixed(<span class=\"tok-n\">1</span>) + <span class=\"tok-s\">\"ms\"</span>);\n\n<span class=\"tok-c\">// reduced motion: sleep() caps at 40ms</span>\n<span class=\"tok-k\">function</span> <span class=\"tok-f\">sleep</span>(ms){\n  <span class=\"tok-k\">return new</span> Promise(<span class=\"tok-k\">function</span>(r){\n    setTimeout(r, reduced\n      ? Math.min(ms, <span class=\"tok-n\">40</span>) : ms); });\n}</pre>\n      </article>\n    </div>\n\n    <div class=\"boundary\">\n      <h3>The honest boundary</h3>\n      <p>GreekNN, LangGraph, FAISS, Flask, MCP, FinBERT and ONNX — <strong>none of that code runs on this page</strong>. Those are production systems in their own repositories, described and linked from the project deep-dives below. What runs here is a faithful miniature of the <em>pattern</em>: hybrid retrieval, reranking, grounded composition, and a gate that would rather refuse than invent.</p>\n      <p>Scaling it is equally plain: because answers are pre-written per chunk, new topics mean editing <span class=\"mono\">KB</span> and <span class=\"mono\">SYNONYMS</span> in the file — right for a portfolio, not a general chatbot. Phase 2 deploys the real KnowledgeStore backend and points this twin at it, so the demo stops being a miniature of the system and becomes the system, live.</p>\n      <div class=\"contact-ctas\">\n        <a class=\"btn btn-primary\" href=\"#ask\">Try the twin</a>\n        <a class=\"btn btn-ghost\" href=\"https://github.com/piyush-personalProject/faq-rag-assistant\" target=\"_blank\" rel=\"noopener\">KnowledgeStore code ↗</a>\n        <a class=\"btn btn-ghost\" href=\"https://github.com/piyush-personalProject/greek-nn\" target=\"_blank\" rel=\"noopener\">GreekNN code ↗</a>\n      </div>\n    </div>\n  </div>\n</section>\n\n<!-- ================= EXPERIENCE ================= -->"
+  },
+  "experience": {
+    "index": "04",
+    "heading": "Experience",
+    "subHtml": "Building technology since 2010 — from coupon systems to cross-asset risk engines, always on platforms where <strong>the numbers have to be right</strong>.",
+    "roles": [
+      {
+        "company": "Standard Chartered",
+        "title": "Tech Lead · Singapore",
+        "when": "Apr 2022 — Present",
+        "current": true,
+        "bulletsHtml": [
+          "Lead the market risk team supporting <strong>FX, commodities, precious metals and rates</strong> desks — hands-on mentorship and end-to-end delivery of complex risk systems.",
+          "Designed and built the platform processing <strong>15,000 daily batches</strong> (Spark/Hadoop, migrated to ClickHouse) and the cross-asset <strong>MAS/HKMA</strong> regulatory reporting solution with optimised VaR and risk attribution.",
+          "Delivered the in-house risk compute engine: <strong>$2M+ saved</strong> versus vendor products, supporting <strong>$250M AUM</strong>; computation cut from 2 hours to 45 minutes. ML entity resolution with Extra Trees."
+        ]
+      },
+      {
+        "company": "Morgan Stanley",
+        "title": "Dev Lead",
+        "when": "Oct 2020 — Apr 2022",
+        "current": false,
+        "bulletsHtml": [
+          "Led development of an <strong>Order Management System</strong> and onboarded Credit Default Swaps (CDS) and Credit Default Indices (CDX).",
+          "Built the <strong>Portfolio Rebalancing View</strong> for multi-asset teams and a research platform giving portfolio managers data-driven insights and analytics.",
+          "Supported a <strong>$200M AUM</strong> business across the Singapore IM Trading Desk and London Portfolio Management Desk."
+        ]
+      },
+      {
+        "company": "Credit Suisse",
+        "title": "Dev Lead",
+        "when": "2014 — Oct 2020",
+        "current": false,
+        "bulletsHtml": [
+          "Designed and developed the <strong>equity Order Management System</strong> for private banking clients, plus an STP system enriching trades across all asset classes into the core banking system.",
+          "Built a centralised <strong>HKMA post-trade investment suitability</strong> regulatory ecosystem from scratch — an in-house rule engine executing hundreds of rules in milliseconds.",
+          "Unified system saved <strong>$1M+</strong> and supported a <strong>$100M+ AUM</strong> business."
+        ]
+      },
+      {
+        "company": "Goldman Sachs",
+        "title": "Associate",
+        "when": "May 2013 — May 2014",
+        "current": false,
+        "bulletsHtml": [
+          "Automated <strong>global cash payments</strong> flows to improve Liquidity Trade Management System efficiency.",
+          "Enhanced coupon window systems and built the global ecosystem for <strong>repo trading</strong> across trade types."
+        ]
+      },
+      {
+        "company": "Accenture",
+        "title": "Software Engineer",
+        "when": "2010 — Apr 2013",
+        "current": false,
+        "bulletsHtml": [
+          "Developed coupon and rewards systems, an access control service for <strong>responsible gambling</strong>, and a configuration system for horse gambling options."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "index": "05",
+    "heading": "Project deep-dives",
+    "subHtml": "Three systems that show the range: an AI assistant that refuses to hallucinate, a neural-network risk engine that turns market news into Greeks impact, and a market risk platform that replaced vendor products worth millions.",
+    "articlesHtml": [
+      "<article class=\"project\" aria-labelledby=\"ks-h\">\n      <div class=\"project-in\">\n        <p class=\"project-kicker\">GenAI <span class=\"sep\">/</span> RAG <span class=\"sep\">/</span> Privacy-first</p>\n        <h3 id=\"ks-h\">KnowledgeStore — the self-healing RAG assistant</h3>\n        <p class=\"lede\">Most RAG demos answer confidently whether or not they're right. KnowledgeStore is built around the opposite instinct: <strong>every answer is scored for accuracy and faithfulness, and regenerated — up to 3 attempts — when the score is low.</strong> It runs 100% private and offline: no API keys, no cloud, no data leaving the machine. The demo at the top of this page is a browser-sized echo of exactly this design.</p>\n\n        <div class=\"arch\" aria-label=\"KnowledgeStore architecture flow\">\n          <h4>Architecture</h4>\n          <div class=\"arch-flow\">\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Question</div>\n              <div class=\"ab-d\">User asks an FAQ-style question via the <span class=\"mono\">Flask</span> app or an <span class=\"mono\">MCP</span> client.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Hybrid retrieval</div>\n              <div class=\"ab-d\"><span class=\"mono\">BM25</span> keyword search + <span class=\"mono\">FAISS</span> semantic search over HuggingFace embeddings.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Reranking</div>\n              <div class=\"ab-d\">Candidates rescored so the strongest evidence leads the context.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Generation</div>\n              <div class=\"ab-d\">Local <span class=\"mono\">gpt2-medium</span> composes the answer from retrieved context only.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box gate\">\n              <div class=\"ab-t\">LangGraph quality gate</div>\n              <div class=\"ab-d\">Accuracy + faithfulness scored. Pass → answer. Fail → regenerate.</div>\n            </div>\n          </div>\n          <p class=\"arch-loop\"><span class=\"mono\">↺ SELF-HEALING LOOP</span><span>If the quality gate scores an answer too low, LangGraph routes it back for regeneration — up to 3 attempts — instead of shipping a weak answer. That loop is the difference between a chatbot and a system you can trust with real documents.</span></p>\n        </div>\n\n        <div class=\"proj-cols\">\n          <div>\n            <h4>What makes it different</h4>\n            <ul class=\"checklist\">\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Self-healing answers</strong> — LangGraph quality checks regenerate low-scoring answers automatically (up to 3 attempts).</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Hybrid search done properly</strong> — BM25 catches exact terms, FAISS catches meaning, reranking arbitrates between them.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>100% private / offline</strong> — no API keys, no cloud calls. Built for environments where documents can't leave the building — like a bank.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>MCP integration</strong> — exposes the knowledge base through the Model Context Protocol, so other AI tools can query it as a first-class source.</span></li>\n            </ul>\n          </div>\n          <div>\n            <h4>Stack</h4>\n            <div class=\"stack-tags\">\n              <span class=\"tag\">Python</span><span class=\"tag\">Flask</span><span class=\"tag\">LangGraph</span>\n              <span class=\"tag\">FAISS</span><span class=\"tag\">BM25</span><span class=\"tag\">HuggingFace embeddings</span>\n              <span class=\"tag\">gpt2-medium</span><span class=\"tag\">MCP</span><span class=\"tag\">Reranking</span>\n            </div>\n            <h4 style=\"margin-top:26px\">Why it matters</h4>\n            <p style=\"color:var(--ink-2);font-size:.96rem;line-height:1.6;margin:0\">Financial institutions sit on exactly the documents RAG is best at — policies, FAQs, procedures — and exactly the constraints cloud AI struggles with. KnowledgeStore shows the pattern that works there: local models, hybrid retrieval, and an evaluation loop that treats a wrong answer as a bug, not a shrug.</p>\n          </div>\n        </div>\n      </div>\n      <div class=\"project-foot\">\n        <span class=\"foot-note\">Open source — read the code, run it offline.</span>\n        <a class=\"btn btn-primary\" href=\"https://github.com/piyush-personalProject/faq-rag-assistant\" target=\"_blank\" rel=\"noopener\">\n          <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>\n          View on GitHub ↗\n        </a>\n      </div>\n    </article>",
+      "<article class=\"project\" aria-labelledby=\"greeknn-h\">\n      <div class=\"project-in\">\n        <p class=\"project-kicker\">AI + Quant Risk <span class=\"sep\">/</span> Neural Networks <span class=\"sep\">/</span> NLP <span class=\"sep\">/</span> Front Office</p>\n        <h3 id=\"greeknn-h\">GreekNN — the news-driven neural risk engine</h3>\n        <p class=\"lede\">News moves markets before most risk systems react. GreekNN closes that gap: a <strong>real-time, neural-network-based portfolio risk system</strong> that reads market headlines, predicts the volatility shock, and shows traders the <strong>Greeks impact</strong> — Delta, Gamma, Vega, Theta and Rho — as it happens. Where KnowledgeStore is GenAI/RAG, GreekNN is the other half of the story: <strong>neural nets and NLP applied to front-office quantitative risk</strong>.</p>\n\n        <div class=\"arch\" aria-label=\"GreekNN news-to-risk pipeline\">\n          <h4>News-to-risk pipeline</h4>\n          <div class=\"arch-flow\">\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">News headline</div>\n              <div class=\"ab-d\">Aggregated from <span class=\"mono\">NewsAPI</span> and RSS feeds — MAS, Fed, ECB.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">NLP engine</div>\n              <div class=\"ab-d\"><span class=\"mono\">FinBERT</span> sentiment analysis extracts a structured event vector: type, sentiment, importance.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Vol shock model</div>\n              <div class=\"ab-d\">Predicts how the volatility surface shifts in response to the event.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Vol surface service</div>\n              <div class=\"ab-d\">Versions the shocked surface, served low-latency from multi-tier cache.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box\">\n              <div class=\"ab-t\">Risk engine</div>\n              <div class=\"ab-d\">Neural-network Greeks via <span class=\"mono\">ONNX</span> / <span class=\"mono\">PyTorch</span> / Black-Scholes.</div>\n            </div>\n            <span class=\"arch-arrow\" aria-hidden=\"true\">→</span>\n            <div class=\"arch-box gate\">\n              <div class=\"ab-t\">Greeks impact</div>\n              <div class=\"ab-d\">Delta / Vega / Gamma portfolio impact, ticking live to the trader UI.</div>\n            </div>\n          </div>\n          <p class=\"arch-loop\"><span class=\"mono\">EXAMPLE</span><span>A Fed rate decision headline becomes event type <span class=\"mono\">INTEREST_RATE</span>, sentiment <span class=\"mono\">-0.73</span>, importance <span class=\"mono\">0.82</span> — which drives a vol shock and a quantified Delta/Vega/Gamma impact on the portfolio, with risk attribution broken down by explicit percentages.</span></p>\n        </div>\n\n        <div class=\"proj-cols\">\n          <div>\n            <h4>What was built</h4>\n            <ul class=\"checklist\">\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Real-time Greeks for traders</strong> — visualisation, spot horizon views and time-ladder analysis (with news filter), streamed over WebSockets from a FastAPI backend.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Correlation risk management</strong> — cross-asset correlation analysis, stress-testing scenarios and correlation-adjusted risk reporting.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Low-latency plumbing</strong> — multi-tier caching (Memory → Redis → Disk) for surface retrieval, live FX spot rates via Alpha Vantage / Frankfurter, and alerts for spot movements and risk-limit breaches.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Built like production</strong> — modular Python across 10 core modules, Pydantic schemas, Docker / docker-compose, Prometheus metrics, a pytest suite, structured logging, and full auditability of pipeline executions.</span></li>\n            </ul>\n          </div>\n          <div>\n            <h4>Stack</h4>\n            <div class=\"stack-tags\">\n              <span class=\"tag\">Python</span><span class=\"tag\">PyTorch</span><span class=\"tag\">ONNX</span>\n              <span class=\"tag\">FinBERT</span><span class=\"tag\">FastAPI</span><span class=\"tag\">WebSockets</span>\n              <span class=\"tag\">Redis</span><span class=\"tag\">Docker</span><span class=\"tag\">Prometheus</span>\n            </div>\n            <div class=\"metric-tiles\">\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">5<span class=\"unit\"> Greeks</span></div>\n                <div class=\"m-lbl\">Delta, Gamma, Vega, Theta and Rho — computed by the NN risk engine</div>\n              </div>\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">10<span class=\"unit\"> modules</span></div>\n                <div class=\"m-lbl\">core modules in a modular Python architecture</div>\n              </div>\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">-0.73</div>\n                <div class=\"m-lbl\">FinBERT sentiment in the Fed rate-decision example</div>\n              </div>\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">0.82</div>\n                <div class=\"m-lbl\">event importance score driving that vol shock</div>\n              </div>\n            </div>\n            <h4 style=\"margin-top:26px\">Why it matters</h4>\n            <p style=\"color:var(--ink-2);font-size:.96rem;line-height:1.6;margin:0\">A headline is a risk event with a timestamp. GreekNN treats it that way — structuring news into event vectors, shocking the vol surface, and repricing Greeks before the desk has finished reading the alert. Trade entry even triggers an automatic risk assessment.</p>\n          </div>\n        </div>\n      </div>\n      <div class=\"project-foot\">\n        <span class=\"foot-note\">Open source — neural nets, FinBERT and front-office Greeks.</span>\n        <a class=\"btn btn-primary\" href=\"https://github.com/piyush-personalProject/greek-nn\" target=\"_blank\" rel=\"noopener\">\n          <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>\n          View on GitHub ↗\n        </a>\n      </div>\n    </article>",
+      "<article class=\"project\" aria-labelledby=\"mr-h\">\n      <div class=\"project-in\">\n        <p class=\"project-kicker\">Fintech <span class=\"sep\">/</span> Market risk <span class=\"sep\">/</span> Standard Chartered</p>\n        <h3 id=\"mr-h\">Intraday multi-asset market risk platform</h3>\n        <p class=\"lede\">Front-office ticking risk for <strong>FX, equity and precious metals</strong>, plus the batch engine behind it: a high-performance platform processing <strong>15,000 daily batches</strong> for the FX, commodities, precious metals and rates desks — originally built on Spark/Hadoop, then migrated to ClickHouse for throughput. The in-house risk compute engine replaced vendor products outright.</p>\n\n        <div class=\"proj-cols\">\n          <div>\n            <h4>What was built</h4>\n            <ul class=\"checklist\">\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Cross-asset regulatory reporting</strong> for MAS and HKMA, with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decisions.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Spark/Hadoop → ClickHouse migration</strong> for enhanced throughput across 15,000 daily batches.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Trader workflow optimisation</strong> — caching, cloud-based planning on AWS and advanced threading strategies.</span></li>\n              <li><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><strong>Ladder and horizon reports</strong> onboarded to the FXO and commodities desks.</span></li>\n            </ul>\n            <div class=\"stack-tags\" style=\"margin-top:22px\">\n              <span class=\"tag\">ClickHouse</span><span class=\"tag\">Spark</span><span class=\"tag\">Hadoop</span>\n              <span class=\"tag\">AWS</span><span class=\"tag\">VaR</span><span class=\"tag\">Risk attribution</span>\n              <span class=\"tag\">MAS / HKMA</span>\n            </div>\n          </div>\n          <div>\n            <div class=\"perf\" aria-label=\"Computation time before and after optimisation\">\n              <h4>Computation time</h4>\n              <div class=\"perf-row\">\n                <div class=\"perf-lbl\"><span>Before optimisation</span><b>2h 00m</b></div>\n                <div class=\"perf-bar\"><div class=\"perf-fill before\"></div></div>\n              </div>\n              <div class=\"perf-row\">\n                <div class=\"perf-lbl\"><span>After caching + AWS + threading</span><b>45m</b></div>\n                <div class=\"perf-bar\"><div class=\"perf-fill after\"></div></div>\n              </div>\n              <p class=\"perf-note\">Platform performance improved by <b>over 50%</b> — computation cut from 2 hours to 45 minutes, so desks get risk numbers while they can still act on them.</p>\n            </div>\n            <div class=\"metric-tiles\">\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">$2M<span class=\"unit\">+</span></div>\n                <div class=\"m-lbl\">cost savings from replacing vendor products with the in-house engine</div>\n              </div>\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">$250M</div>\n                <div class=\"m-lbl\">AUM currently supported by that engine</div>\n              </div>\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">15,000</div>\n                <div class=\"m-lbl\">daily batches processed across the desks</div>\n              </div>\n              <div class=\"metric-tile\">\n                <div class=\"m-num\">4<span class=\"unit\"> desks</span></div>\n                <div class=\"m-lbl\">FX, commodities, precious metals and rates</div>\n              </div>\n            </div>\n          </div>\n        </div>\n      </div>\n    </article>"
+    ],
+    "miniProjectHtml": "<div class=\"mini-project\">\n      <span class=\"mp-badge\">ML IN PRODUCTION</span>\n      <div>\n        <h3>Entity resolution with Extra Trees</h3>\n        <p>At Standard Chartered I implemented <strong>machine learning models (Extra Trees Classifier)</strong> for advanced entity resolution — matching and deduplicating entities across risk data so the numbers above rest on clean, consistent identities.</p>\n      </div>\n      <div class=\"stack-tags\">\n        <span class=\"tag\">Extra Trees</span><span class=\"tag\">Python</span><span class=\"tag\">Entity resolution</span>\n      </div>\n    </div>"
+  },
+  "skills": {
+    "index": "06",
+    "heading": "Skills map",
+    "subHtml": "Four layers, one through-line: <strong>production systems where correctness matters</strong> — whether that's a VaR number a regulator will read, or an AI answer that has to prove it's grounded.",
+    "rows": [
+      {
+        "titleHtml": "GenAI &amp; RAG",
+        "blurbHtml": "The KnowledgeStore stack — retrieval that <b>checks itself</b> before answering.",
+        "tags": [
+          {
+            "label": "RAG architecture",
+            "hot": true
+          },
+          {
+            "label": "LangGraph",
+            "hot": true
+          },
+          {
+            "label": "Hybrid search (BM25 + semantic)",
+            "hot": true
+          },
+          {
+            "label": "Reranking",
+            "hot": true
+          },
+          {
+            "label": "Self-healing / LLM evaluation",
+            "hot": true
+          },
+          {
+            "label": "Embeddings",
+            "hot": false
+          },
+          {
+            "label": "FAISS",
+            "hot": false
+          },
+          {
+            "label": "HuggingFace",
+            "hot": false
+          },
+          {
+            "label": "MCP (Model Context Protocol)",
+            "hot": false
+          },
+          {
+            "label": "Privacy-first / offline AI",
+            "hot": false
+          }
+        ]
+      },
+      {
+        "titleHtml": "ML &amp; Data",
+        "blurbHtml": "Neural nets for Greeks, FinBERT for news, and data platforms at <b>bank scale</b> — 15,000 batches a day.",
+        "tags": [
+          {
+            "label": "Neural networks",
+            "hot": true
+          },
+          {
+            "label": "PyTorch",
+            "hot": true
+          },
+          {
+            "label": "ONNX",
+            "hot": true
+          },
+          {
+            "label": "FinBERT / NLP",
+            "hot": true
+          },
+          {
+            "label": "Entity resolution (Extra Trees)",
+            "hot": true
+          },
+          {
+            "label": "Spark",
+            "hot": false
+          },
+          {
+            "label": "ClickHouse",
+            "hot": false
+          },
+          {
+            "label": "Hadoop",
+            "hot": false
+          },
+          {
+            "label": "Kafka",
+            "hot": false
+          },
+          {
+            "label": "Big Data",
+            "hot": false
+          },
+          {
+            "label": "AWS",
+            "hot": false
+          }
+        ]
+      },
+      {
+        "titleHtml": "Engineering",
+        "blurbHtml": "Low-latency, high-throughput systems built and <b>owned end to end</b>.",
+        "tags": [
+          {
+            "label": "Java",
+            "hot": false
+          },
+          {
+            "label": "Python",
+            "hot": false
+          },
+          {
+            "label": "Flask",
+            "hot": false
+          },
+          {
+            "label": "FastAPI",
+            "hot": false
+          },
+          {
+            "label": "WebSockets",
+            "hot": false
+          },
+          {
+            "label": "Redis",
+            "hot": false
+          },
+          {
+            "label": "Docker",
+            "hot": false
+          },
+          {
+            "label": "Prometheus",
+            "hot": false
+          },
+          {
+            "label": "Microservices",
+            "hot": false
+          },
+          {
+            "label": "Low Latency",
+            "hot": false
+          },
+          {
+            "label": "Multithreading",
+            "hot": false
+          },
+          {
+            "label": "React",
+            "hot": false
+          },
+          {
+            "label": "Kubernetes",
+            "hot": false
+          },
+          {
+            "label": "TDD",
+            "hot": false
+          }
+        ]
+      },
+      {
+        "titleHtml": "Leadership &amp; Domain",
+        "blurbHtml": "Tech Lead bridging <b>business and technology</b> across trading desks and regulators.",
+        "tags": [
+          {
+            "label": "Tech Lead",
+            "hot": true
+          },
+          {
+            "label": "Mentoring & team development",
+            "hot": false
+          },
+          {
+            "label": "Market risk",
+            "hot": false
+          },
+          {
+            "label": "VaR & risk attribution",
+            "hot": false
+          },
+          {
+            "label": "MAS / HKMA regulatory reporting",
+            "hot": false
+          },
+          {
+            "label": "Order Management Systems",
+            "hot": false
+          },
+          {
+            "label": "FX · Commodities · Rates · Equities",
+            "hot": false
+          }
+        ]
+      }
+    ]
+  },
+  "contactSection": {
+    "headingHtml": "AI that proves itself. <span class=\"accent\">Let's talk.</span>",
+    "body": "Whether it's privacy-first GenAI for regulated environments, a RAG system that checks its own answers, or risk platforms at bank scale — email or WhatsApp me directly, or connect on LinkedIn. The code is on GitHub."
+  },
+  "footer": {
+    "left": "Piyush Jain · Singapore · Building technology since 2010",
+    "middle": "RAG demo runs in-browser · no data leaves this page"
+  }
+}

@@ -1,1 +1,12 @@
-{"description":"Single-file interactive AI portfolio with an in-browser RAG digital twin (Piyush Jain).","engines":{"node":">=18"},"name":"interactive-ai-portfolio","private":true,"scripts":{"serve":"python3 -m http.server 8000","test":"node --test tests/*.test.js"},"version":"1.0.0"}
+{
+  "name": "interactive-digital-twin",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive AI portfolio with an in-browser RAG digital twin (Piyush Jain). v2: modular, profile.json-driven, no build step.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node --test tests/*.test.js"
+  }
+}

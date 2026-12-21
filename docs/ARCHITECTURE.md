@@ -1,41 +1,57 @@
-# Architecture — Interactive AI Portfolio & Digital Twin
+# Architecture — Interactive AI Portfolio & Digital Twin (v2)
 
-This document describes the system exactly as implemented in [`index.html`](../index.html). Every constant and formula below was verified against the source. It also records the design decisions, trade-offs, limits, and the Phase 2 target architecture.
+This document describes the system exactly as implemented in this repository. Every constant and formula below was verified against the source. v2 is a behaviour-preserving refactor of v1's single 136 KB `index.html` into small ES modules plus JSON data files; the twin pipeline (§3 onwards) is unchanged — logic was moved, not rewritten. See §Migration from v1 for the equivalence evidence.
 
 ## 1. System context
 
-The portfolio is a **single static HTML file** with no server, database, build step, framework, or API keys. A visitor's browser downloads `index.html`, renders the page, and runs the digital-twin engine locally. Questions typed into the twin never leave the device; the only external request the page makes is Google Fonts.
+The portfolio is a **static site with no server, database, build step, framework, or API keys**. A visitor's browser downloads the shell `index.html`, the CSS/JS modules, and two same-origin JSON files (`data/profile.json`, `data/kb.json`), renders the page from the profile data, and runs the digital-twin engine locally. Questions typed into the twin never leave the device; external requests are Google Fonts and the same-origin data files. Because ES modules and `fetch()` are blocked under `file://`, local preview needs a static server (`npm run serve`); any static host (GitHub Pages etc.) works with relative paths.
 
 ```mermaid
 flowchart LR
-    Visitor([Visitor / recruiter]) -->|opens link| Page[index.html<br/>static page + twin engine]
-    Page -->|renders| Sections[Hero · Twin demo · How it's built<br/>Code walkthrough · Experience<br/>Projects · Skills · Contact]
-    Visitor -->|asks a question| Twin[In-browser RAG miniature]
+    Visitor([Visitor / recruiter]) -->|opens link| Shell[index.html shell]
+    Shell -->|loads| Modules[css/ + js/ ES modules]
+    Modules -->|fetch| Data[(data/profile.json<br/>data/kb.json)]
+    Modules -->|renders| Sections[Hero · Twin demo · How it's built<br/>Code walkthrough · Experience<br/>Projects · Skills · Contact]
+    Visitor -->|asks a question| Twin[In-browser RAG miniature<br/>js/twin/*]
     Twin -->|grounded answer + citations<br/>or refusal| Visitor
     Visitor -->|Email / WhatsApp buttons| Owner([Piyush Jain])
-    Page -.->|links out| KS[KnowledgeStore repo<br/>production RAG]
-    Page -.->|links out| GNN[GreekNN repo<br/>production NN risk]
+    Shell -.->|links out| KS[KnowledgeStore repo<br/>production RAG]
+    Shell -.->|links out| GNN[GreekNN repo<br/>production NN risk]
 ```
 
-**Actors:** visitors (recruiters, collaborators, engineers evaluating the work) and the owner, who receives contact via the Email/WhatsApp buttons. There is no admin surface; content changes are code edits.
+**Actors:** visitors (recruiters, collaborators, engineers evaluating the work) and the owner, who receives contact via the Email/WhatsApp buttons. There is no admin surface; content changes are edits to `data/profile.json` / `data/kb.json`.
 
-## 2. Component map (single file)
+## 2. Component map (v2 modules)
 
-`index.html` (~136 KB) is organised as:
-
-| Region | Contents |
+| File | Contents |
 |---|---|
-| `<head>` | Meta, Google Fonts (Archivo / Public Sans / JetBrains Mono), main inline `<style>` (design tokens, nav, hero, demo/trace panels, sections) |
-| `<body>` sections | Sticky nav → Hero (impact stats + Email/WhatsApp CTAs) → `#ask` twin demo (chat panel, pipeline-trace panel, sources, confidence bar) → "How this twin is built" → Engineers' code walkthrough (with probe buttons) → Experience timeline → Projects (KnowledgeStore, GreekNN, market-risk platform, ML entity resolution) → Skills → Contact (Email/WhatsApp/LinkedIn/GitHub) + footer |
-| `<script>` 1 | **Twin engine + UI wiring**: `KB`, `SYNONYMS`, `STOP`, `tokenize()`, `expandTerms()`, index build (`DF`, `CHUNK_TERMS`, `idf()`), `retrieve()`, `rerank()`, `relevancePct()`, `confidencePct()`, `SUGGESTIONS`, then DOM-guarded UI code (`ask()`, trace rendering, source cards, chips) |
-| `<script>` 2 | Code-walkthrough probe buttons: scroll to `#ask` and submit a canned question through the real form |
-| `<script>` 3 | Contact-button support: native `target="_blank"` navigation (never `preventDefault`), highlight of the copyable email/number fallback, Copy buttons, Gmail-compose fallback link |
+| `index.html` | Shell only (~1.4 KB): meta, Google Fonts, five stylesheet links, `<div id="app">`, `<script type="module" src="js/main.js">` |
+| `css/base.css` | Design tokens, reset, typography, background texture |
+| `css/layout.css` | Nav, hero, contact-direct fallback, system card, stats, sections |
+| `css/twin.css` | Chat panel, chips, pipeline trace, source cards, confidence |
+| `css/how-built.css` | "How this twin is built" section styles |
+| `css/walkthrough.css` | Engineers' code walkthrough styles |
+| `js/main.js` | Bootstrap: fetch `data/profile.json` + `data/kb.json`, render sections in v1 order, wire contact + twin |
+| `js/render/util.js` | HTML escaping; mailto/wa.me/Gmail href builders from `profile.contact` |
+| `js/render/hero.js` | Nav, hero (CTAs, system card, stats) |
+| `js/render/sections.js` | Ask, experience, projects, skills, contact, footer renderers |
+| `js/render/contact.js` | Email/WhatsApp buttons, copyable direct details, copy/flash wiring (never `preventDefault`) |
+| `js/twin/tokenize.js` | `STOP` stopword set, `tokenize()` |
+| `js/twin/synonyms.js` | `SYNONYMS` (52 keys), `expandTerms()` (0.55 expansion weight) |
+| `js/twin/retrieve.js` | `createRetriever(kb)`: field-weighted index (`DF`, `CHUNK_TERMS`), `idf()`, `retrieve()` with phrase bonuses |
+| `js/twin/rerank.js` | `rerank()`, `relevancePct()`, `confidencePct()` |
+| `js/twin/answer.js` | `decide()` grounding gate (≥1.7, second-chunk 58%/1.4, refusal cap 38), answer/meta HTML assembly |
+| `js/twin/ui.js` | Chat UI, staged pipeline trace (520/520/640/560 ms), source cards, chips, walkthrough probe buttons, welcome + auto-run |
+| `data/profile.json` | **All personal content**: meta, person, links, contact, nav, hero/stats, ask copy + suggestions, how-built & walkthrough HTML fragments, experience roles, project articles, skills rows, contact section, footer |
+| `data/kb.json` | The 18 twin knowledge chunks (§3) |
 
-The engine portion of script 1 has **no DOM dependency** — UI wiring is guarded by `typeof document !== "undefined" && document.getElementById("chatLog")`. That is what lets the test suite load the engine in Node (see §9).
+The engine modules (`tokenize/synonyms/retrieve/rerank/answer`) have **no DOM dependency** and take the KB as an injected argument (`createRetriever(kb)`), which is what lets the test suite import them directly in Node (see §9) and what makes the code generic: swap the two JSON files and the same modules render and answer for a different person.
+
+**Data-driven rendering:** structured content (hero, stats, experience, skills, contact) is rendered from typed fields; rich editorial sections (how-built, walkthrough, project articles) are stored as HTML fragments in `profile.json` and injected verbatim. That hybrid keeps v2 pixel- and text-identical to v1 while still separating content from code; fragments are the pragmatic escape hatch for one-off editorial markup.
 
 ## 3. Knowledge base
 
-`KB` is an array of **18 hand-curated chunks**. Schema per chunk:
+`data/kb.json` is an array of **18 hand-curated chunks**. Schema per chunk:
 
 ```js
 {
@@ -212,14 +228,14 @@ The page states this boundary explicitly ("How this twin is built" comparison ta
 
 ## 8. Scaling limits
 
-- **Content:** answer quality/coverage grows by editing `KB`, `SYNONYMS`, and phrase bonuses. Fine for a portfolio (tens of chunks); not a general chatbot.
+- **Content:** answer quality/coverage grows by editing `data/kb.json`, `SYNONYMS`, and phrase bonuses. Fine for a portfolio (tens of chunks); not a general chatbot.
 - **Retrieval:** exhaustive scoring is O(chunks × query terms). Comfortable to hundreds of chunks in-browser; beyond that, an inverted index or server-side vector search is needed.
 - **Language:** English-only tokenization/stopwords/synonyms; no stemming (synonyms partially compensate).
 - **Freshness:** content is as current as the last edit; there is no ingestion pipeline.
 
 ## 9. Testing
 
-`tests/twin.test.js` (Node's built-in test runner, zero dependencies) extracts the engine `<script>` from `index.html`, executes it in a `vm` context with no DOM, and asserts against the **real** code:
+`tests/twin.test.js` (Node's built-in test runner, zero dependencies) imports the twin ES modules directly, loads `data/kb.json`, and asserts against the **real** code (v1 extracted the engine script from HTML; v2 modules make that unnecessary). `tests/profile.test.js` adds schema validation for both JSON data files, rendered section order, and shell asset references — 32 tests total:
 
 - KB: 18 chunks, required fields, unique/expected ids; 52 synonym keys.
 - `tokenize` stopword/short-token/hyphen behaviour; `expandTerms` weights (1 / 0.55) and first-wins dedup.
@@ -248,3 +264,13 @@ flowchart LR
 ```
 
 Migration notes: the UI already renders candidates, rerank movement, citations, and confidence, so the API only needs to return those fields; the in-browser engine can remain as an offline fallback. New concerns Phase 2 must add: rate limiting/abuse control on a public endpoint, CORS, latency budgeting for the trace animation, and keeping the refusal behaviour when the quality gate exhausts regeneration attempts.
+
+## Migration from v1 (equivalence evidence)
+
+v1 was one 136,464-byte `index.html`. v2 moves, without rewriting:
+
+- **CSS** — the three v1 `<style>` blocks split into five files at the original comment boundaries, cascade order preserved. Verified: concatenated v2 CSS is identical to v1's style blocks after stripping comments/whitespace (29,654 normalized chars both sides).
+- **Content** — all personal copy extracted to `data/profile.json`; KB extracted to `data/kb.json`. Verified: visible text extracted from v1 `<body>` vs v2 rendered output is **identical** (954 lines, zero diff). Href inventory matches except the four `<head>` asset links that now live in the shell. Contact hrefs: 4× `mailto:piyushvick@gmail.com`, 4× `wa.me/6587980844` (hero + contact, button + visible text), same as v1.
+- **Engine** — `tokenize/expandTerms/retrieve/rerank/relevancePct/confidencePct` moved verbatim (including phrase bonuses and the first-occurrence-wins synonym-weight nuance, §4.2); grounding/second-chunk/refusal logic extracted from `ask()` into `decide()` with identical thresholds. Verified: 18 probe questions (suggestions, GreekNN/FinBERT, refusal cases, phrase-bonus cases) produce identical ranked chunk order, rerank scores (to 1e-12), grounded/used/confidence outcomes in v1 and v2. Flagship 97%, GreekNN 81%, impact 72%, favourite-food refusal 10% — unchanged.
+- **Tests** — all 23 v1 tests ported (now importing modules directly instead of extracting script from HTML), plus 9 profile/kb schema and rendered-structure tests: **32 passing**, zero dependencies.
+- **Deliberate differences** — (1) `file://` preview no longer works (ES modules + `fetch`); use `npm run serve`. (2) Page renders after two same-origin JSON fetches instead of inline content; a `<noscript>` note and a load-failure message cover the degraded cases. (3) Title/meta description are set from `profile.meta` at runtime (shell carries the same values for first paint/SEO).

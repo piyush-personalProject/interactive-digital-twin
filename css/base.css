@@ -1,0 +1,60 @@
+/* Base: tokens, reset, typography, background texture (from v1 head <style>). */
+  :root{
+    --bg:#06080c;
+    --bg-2:#0a0e15;
+    --panel:#0d121c;
+    --panel-2:#111826;
+    --line:#1e2839;
+    --line-soft:#161e2d;
+    --ink:#eef2f8;
+    --ink-2:#c3ccd9;
+    --muted:#93a1b5;
+    --faint:#6b7a90;
+    --teal:#2dd4bf;
+    --teal-dim:#134e4a;
+    --amber:#f5b544;
+    --violet:#a78bfa;
+    --red:#fb7185;
+    --radius:18px;
+    --font-display:"Archivo",system-ui,sans-serif;
+    --font-body:"Public Sans",system-ui,sans-serif;
+    --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
+  }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--font-body);font-size:16.5px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--teal);color:#04211d}
+  a{color:var(--teal)}
+  a:focus-visible,button:focus-visible,input:focus-visible{
+    outline:2px solid var(--amber);outline-offset:3px;border-radius:6px;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+  .mono{font-family:var(--font-mono)}
+
+  /* ---------- background texture ---------- */
+  .glow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .glow::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(720px 420px at 82% -6%,rgba(45,212,191,.13),transparent 62%),
+      radial-gradient(640px 460px at -10% 22%,rgba(167,139,250,.10),transparent 60%),
+      radial-gradient(560px 380px at 55% 108%,rgba(245,181,68,.06),transparent 60%);
+  }
+  .glow::after{
+    content:"";position:absolute;inset:0;opacity:.5;
+    background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+    background-size:72px 72px;
+    -webkit-mask-image:radial-gradient(900px 560px at 50% 0%,#000 30%,transparent 78%);
+            mask-image:radial-gradient(900px 560px at 50% 0%,#000 30%,transparent 78%);
+  }
+

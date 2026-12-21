@@ -1,0 +1,67 @@
+/* Engineers code-walkthrough section (v1 inline <style>). */
+  /* ---------- engineers' code walkthrough ---------- */
+  .walk-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 22px}
+  .walk-stats .metric-tile{background:linear-gradient(170deg,var(--panel-2),var(--panel))}
+  .probes{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 30px;
+    border:1px dashed var(--line);border-radius:16px;padding:16px 18px;background:rgba(13,18,28,.55);
+  }
+  .probes .probes-lbl{
+    font-family:var(--font-mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);font-weight:700;
+  }
+  .walk-steps{display:flex;flex-direction:column;gap:18px}
+  .wstep{
+    display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:30px;align-items:start;
+    border:1px solid var(--line);border-radius:20px;padding:28px 30px;
+    background:linear-gradient(175deg,var(--panel-2),var(--panel) 60%);
+  }
+  .wstep-head{display:flex;align-items:center;gap:13px;margin-bottom:12px;flex-wrap:wrap}
+  .wstep-head .node{
+    width:33px;height:33px;flex:none;border-radius:10px;display:grid;place-items:center;
+    background:var(--bg-2);border:1px solid var(--line);color:var(--teal);
+    font-family:var(--font-mono);font-size:.8rem;font-weight:700;
+  }
+  .wstep.gate .node{border-color:rgba(245,181,68,.55);color:var(--amber)}
+  .wstep-head h3{margin:0;font-family:var(--font-display);font-size:1.22rem;font-weight:800;letter-spacing:-.01em}
+  .wstep.gate h3{color:var(--amber)}
+  .wstep-head .fn{
+    margin-left:auto;font-family:var(--font-mono);font-size:.74rem;color:var(--violet);
+    border:1px solid rgba(167,139,250,.35);border-radius:999px;padding:4px 11px;white-space:nowrap;
+  }
+  .wstep p{margin:0 0 12px;color:var(--ink-2);font-size:.97rem;line-height:1.62}
+  .wstep p:last-child{margin-bottom:0}
+  .wstep p strong{color:var(--ink)}
+  .wstep p .mono{color:var(--teal);font-size:.85rem}
+  .wstep ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+  .wstep li{position:relative;padding-left:24px;color:var(--ink-2);font-size:.94rem;line-height:1.55}
+  .wstep li::before{content:"—";position:absolute;left:0;top:0;color:var(--teal);font-weight:700}
+  .wstep li strong{color:var(--ink)}
+  .wstep li .mono{color:var(--teal);font-size:.83rem}
+  pre.code{
+    margin:0;background:#04060a;border:1px solid var(--line-soft);border-radius:14px;
+    padding:17px 19px;font-family:var(--font-mono);font-size:.8rem;line-height:1.68;color:var(--ink-2);
+    white-space:pre-wrap;overflow-wrap:anywhere;min-width:0;
+  }
+  pre.code .tok-c{color:var(--faint);font-style:italic}
+  pre.code .tok-k{color:var(--violet)}
+  pre.code .tok-s{color:var(--amber)}
+  pre.code .tok-n{color:var(--teal)}
+  pre.code .tok-f{color:#7dd3fc}
+  .boundary{
+    margin-top:22px;border:1px solid rgba(245,181,68,.4);border-radius:20px;padding:28px 30px;
+    background:linear-gradient(175deg,rgba(245,181,68,.06),var(--panel) 55%);
+  }
+  .boundary h3{margin:0 0 10px;font-family:var(--font-display);font-size:1.3rem;font-weight:800;letter-spacing:-.01em;color:var(--amber)}
+  .boundary p{margin:0 0 12px;color:var(--ink-2);font-size:.98rem;line-height:1.65;max-width:88ch}
+  .boundary p strong{color:var(--ink)}
+  .boundary p .mono{color:var(--teal);font-size:.86rem}
+  .boundary .contact-ctas{margin-top:20px}
+  @media (max-width:920px){
+    .wstep{grid-template-columns:1fr;gap:20px;padding:24px 22px}
+    .walk-stats{grid-template-columns:1fr 1fr}
+    .boundary{padding:24px 22px}
+  }
+  @media (max-width:520px){
+    pre.code{font-size:.74rem;padding:14px 15px}
+    .wstep-head .fn{margin-left:0}
+  }

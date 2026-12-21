@@ -1,0 +1,146 @@
+[
+  {
+    "id": "overview",
+    "title": "Who Piyush is",
+    "from": "CV · LinkedIn",
+    "keywords": "who piyush jain about profile summary introduction background singapore tech lead biography overview himself",
+    "snippet": "Tech Lead in Singapore, building technology since 2010, bridging business and technology across market risk and AI.",
+    "answer": "I'm <strong>Piyush Jain</strong>, a Tech Lead based in Singapore, building technology since 2010. I bridge business and technology — leading teams that deliver scalable, high-performance platforms, currently a market risk team at <strong>Standard Chartered</strong> across FX, commodities, precious metals and rates. Alongside that, I build privacy-first GenAI — <strong>KnowledgeStore</strong>, a self-healing RAG assistant — and <strong>GreekNN</strong>, a neural-network risk engine that turns market news into Greeks impact. My career runs Standard Chartered → Morgan Stanley → Credit Suisse → Goldman Sachs → Accenture."
+  },
+  {
+    "id": "self-healing",
+    "title": "Self-healing RAG — KnowledgeStore",
+    "from": "LinkedIn · GitHub",
+    "keywords": "self-healing self healing rag retrieval augmented generation langgraph quality check gate regenerate accuracy faithfulness score low attempts hallucination trustworthy evaluation knowledgestore faq assistant how works",
+    "snippet": "LangGraph quality checks score each answer for accuracy and faithfulness; low scores trigger regeneration, up to 3 attempts.",
+    "answer": "KnowledgeStore is my <strong>self-healing RAG-powered FAQ assistant</strong>. The core idea: an answer isn't shipped just because the model produced it. A <strong>LangGraph quality gate</strong> scores every answer for accuracy and faithfulness against the retrieved context — and if the score is low, the graph routes it back and <strong>regenerates, up to 3 attempts</strong>, instead of showing a weak answer. It's the same pattern this page's demo follows: retrieve, rerank, generate, then self-check before anything reaches you."
+  },
+  {
+    "id": "hybrid-search",
+    "title": "Hybrid search & reranking",
+    "from": "LinkedIn · GitHub",
+    "keywords": "hybrid search bm25 faiss semantic keyword vector embeddings reranking reranker retrieval huggingface similarity search indexing chunks",
+    "snippet": "BM25 keyword search plus FAISS semantic search over HuggingFace embeddings, with reranking to arbitrate between them.",
+    "answer": "Retrieval in KnowledgeStore is <strong>hybrid</strong>: <strong>BM25</strong> keyword search catches exact terms — product names, codes, jargon — while <strong>FAISS</strong> semantic search over <strong>HuggingFace embeddings</strong> catches meaning when the question is phrased differently from the document. A <strong>reranking</strong> stage then rescores the combined candidates so the strongest evidence leads the context window. Keyword-only search misses paraphrases; vector-only search misses exact terms. Hybrid plus reranking is how you get both."
+  },
+  {
+    "id": "privacy-mcp",
+    "title": "Privacy-first AI & MCP",
+    "from": "LinkedIn · GitHub",
+    "keywords": "privacy private offline local no api keys cloud data security mcp model context protocol integration flask gpt2-medium gpt2 deployment on-premise regulated bank documents",
+    "snippet": "100% private and offline — no API keys, no cloud. Flask + FAISS + LangGraph + HuggingFace embeddings + gpt2-medium, with MCP integration.",
+    "answer": "KnowledgeStore runs <strong>100% private and offline — no API keys, no cloud calls</strong>. The stack is Flask, FAISS, LangGraph, HuggingFace embeddings and a local gpt2-medium model, all in Python. That matters in regulated environments like banking, where the documents RAG is best at — policies, FAQs, procedures — are exactly the ones that can't leave the building. It also integrates <strong>MCP (Model Context Protocol)</strong>, so other AI tools can query the knowledge base as a first-class source."
+  },
+  {
+    "id": "ai-skills",
+    "title": "AI skills",
+    "from": "LinkedIn · CV",
+    "keywords": "ai skills artificial intelligence genai generative llm machine learning expertise capabilities rag langgraph embeddings faiss huggingface mcp evaluation what can do",
+    "snippet": "RAG architecture, LangGraph, hybrid search, reranking, embeddings, FAISS, MCP, LLM evaluation — plus PyTorch/ONNX neural nets and FinBERT NLP in GreekNN.",
+    "answer": "My AI toolkit centres on <strong>production-grade RAG</strong>: retrieval architecture, <strong>LangGraph</strong> orchestration with quality gates, <strong>hybrid BM25 + FAISS search</strong>, reranking, embeddings and HuggingFace models, <strong>MCP</strong> integration, and LLM evaluation / self-healing loops that regenerate low-faithfulness answers. Beyond GenAI, <strong>GreekNN</strong> applies <strong>PyTorch/ONNX neural networks</strong> to portfolio Greeks and <strong>FinBERT NLP</strong> to market news, and I run classical ML in production — <strong>Extra Trees</strong> entity resolution at Standard Chartered. I build AI the way I build risk systems: privacy-first, measurable, and owned end to end."
+  },
+  {
+    "id": "greeknn",
+    "title": "GreekNN — neural-network risk engine",
+    "from": "GitHub",
+    "keywords": "greeknn greek nn neural network networks pytorch onnx black scholes greeks delta gamma vega theta rho portfolio risk engine trader front office visualisation visualization spot horizon time ladder websocket ticking fastapi redis docker prometheus",
+    "snippet": "Real-time NN portfolio risk: Greeks (Delta/Gamma/Vega/Theta/Rho) via ONNX/PyTorch/Black-Scholes, FastAPI + WebSocket ticking for the trader UI.",
+    "answer": "<strong>GreekNN</strong> is my real-time, neural-network-based portfolio risk management system, with a <strong>FastAPI</strong> backend serving a front-office trader UI: real-time Greeks visualisation, spot horizon views and time-ladder analysis. The NN risk engine computes portfolio <strong>Greeks — Delta, Gamma, Vega, Theta and Rho — using ONNX/PyTorch/Black-Scholes</strong>, streamed live over <strong>WebSockets</strong>. Under the hood it's modular Python across 10 core modules with Pydantic schemas, multi-tier caching (Memory → Redis → Disk), live FX spot rates via Alpha Vantage/Frankfurter, Docker, Prometheus metrics and a pytest suite — plus alerts for spot movements and risk-limit breaches, and full auditability of pipeline executions."
+  },
+  {
+    "id": "news-risk",
+    "title": "News-driven risk — FinBERT to vol shock",
+    "from": "GitHub · GreekNN",
+    "keywords": "news driven risk finbert nlp sentiment headline headlines newsapi rss mas fed ecb event vectors volatility vol shock surface modelling modeling correlation stress testing scenarios attribution",
+    "snippet": "NewsAPI + MAS/Fed/ECB RSS → FinBERT event vectors → vol shock model → vol surface service → risk engine → Greeks impact.",
+    "answer": "GreekNN's news-to-risk pipeline runs: <strong>News Headline → NLP Engine → Vol Shock Model → Vol Surface Service → Risk Engine → Greeks Impact</strong>. Headlines are aggregated from <strong>NewsAPI</strong> and RSS feeds (MAS, Fed, ECB); <strong>FinBERT</strong> sentiment analysis extracts a structured event vector — event type, sentiment score, importance — and the vol shock model predicts how the volatility surface shifts. In the worked example, a Fed rate decision headline becomes <strong>INTEREST_RATE, sentiment -0.73, importance 0.82</strong>, driving a vol shock and a Delta/Vega/Gamma portfolio impact with explicit percentage attribution. It also handles cross-asset <strong>correlation risk</strong> with stress-testing scenarios and correlation-adjusted reporting, news-driven vol surface versioning, and trade entry with automatic risk assessment."
+  },
+  {
+    "id": "market-risk",
+    "title": "Market risk platform",
+    "from": "CV · Standard Chartered",
+    "keywords": "market risk platform intraday ticking front office fx equity precious metals commodities rates batches clickhouse spark hadoop var value at risk attribution desks trading",
+    "snippet": "Intraday multi-asset market risk (FX, equity, precious metals); 15,000 daily batches; Spark/Hadoop migrated to ClickHouse; VaR and risk attribution.",
+    "answer": "At Standard Chartered I lead the market risk team for <strong>FX, commodities, precious metals and rates</strong> desks. We built a high-performance platform processing <strong>15,000 daily batches</strong> — originally Spark/Hadoop, later migrated to <strong>ClickHouse</strong> for throughput — alongside intraday multi-asset ticking risk for FX, equity and precious metals. It includes cross-asset <strong>MAS/HKMA regulatory reporting</strong> with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decision-making, plus ladder and horizon reports for the FXO and commodities desks."
+  },
+  {
+    "id": "impact",
+    "title": "Impact & cost savings",
+    "from": "CV",
+    "keywords": "impact delivered results savings saved money cost vendor million aum business value achievements outcomes roi replaced",
+    "snippet": "$2M+ saved replacing vendor products ($250M AUM supported); $1M+ saved at Credit Suisse ($100M+ AUM); $200M AUM at Morgan Stanley.",
+    "answer": "The headline: an <strong>in-house risk compute engine that saved $2M+</strong> by replacing vendor products, now supporting <strong>$250M AUM</strong> at Standard Chartered. Before that, a unified system at Credit Suisse saved <strong>$1M+</strong> supporting $100M+ AUM, and at Morgan Stanley my platforms supported a <strong>$200M AUM</strong> business across the Singapore IM Trading Desk and London Portfolio Management Desk. I measure engineering in business outcomes, not tickets closed."
+  },
+  {
+    "id": "performance",
+    "title": "Performance engineering",
+    "from": "CV",
+    "keywords": "performance faster speed optimisation optimization latency throughput caching threading multithreading aws cloud planning computation hours minutes low latency scale scalable",
+    "snippet": "Computation cut from 2 hours to 45 minutes; platform performance up over 50% via caching, AWS cloud planning and threading.",
+    "answer": "Performance work is a recurring theme: at Standard Chartered I optimised trader workflows through <strong>caching, cloud-based planning on AWS and advanced threading strategies</strong>, improving platform performance by <strong>over 50%</strong> and cutting computation time from <strong>2 hours to 45 minutes</strong>. The batch platform's move from Spark/Hadoop to <strong>ClickHouse</strong> was the same instinct — throughput is a feature when desks are waiting on risk numbers. Low latency and multithreading are core skills on my CV."
+  },
+  {
+    "id": "leadership",
+    "title": "Leadership & mentoring",
+    "from": "CV",
+    "keywords": "lead leadership lead teams manage management mentoring mentor team development people hiring strategy stakeholders business bridging delivery ownership culture",
+    "snippet": "Tech Lead managing high-performing teams, hands-on mentorship, end-to-end delivery, bridging business and technology.",
+    "answer": "I lead the way I was led at my best: <strong>hands-on</strong>. As Tech Lead at Standard Chartered I manage a market risk team with direct mentorship and end-to-end ownership of complex system delivery — architecture, build, and the trader and regulator conversations around it. My CV summary puts it plainly: bridging business and technology through strategic leadership and collaborative team development. Mentoring and team development are listed skills, not afterthoughts — I've been a Dev Lead or Tech Lead continuously since Credit Suisse in 2014."
+  },
+  {
+    "id": "regulatory",
+    "title": "Regulatory reporting & rule engines",
+    "from": "CV",
+    "keywords": "regulatory regulation mas hkma reporting compliance var suitability post-trade rule engine rules milliseconds singapore hong kong authority audit",
+    "snippet": "Cross-asset MAS/HKMA reporting with VaR and attribution; HKMA suitability ecosystem with a rule engine running hundreds of rules in milliseconds.",
+    "answer": "Regulatory systems are a speciality. At Standard Chartered: cross-asset <strong>MAS/HKMA regulatory reporting</strong> with optimised VaR and risk attribution. At Credit Suisse I built a centralised <strong>HKMA post-trade investment suitability</strong> ecosystem from scratch, including an in-house <strong>rule engine executing hundreds of rules in milliseconds</strong>. It's the same discipline I bring to AI: when a regulator — or a quality gate — asks 'prove it', the system has an answer."
+  },
+  {
+    "id": "morgan-stanley",
+    "title": "Morgan Stanley — OMS & CDS/CDX",
+    "from": "CV",
+    "keywords": "morgan stanley order management system oms cds credit default swaps cdx indices portfolio rebalancing research platform portfolio managers 2020 2022",
+    "snippet": "Dev Lead 2020–2022: OMS with CDS/CDX onboarding, Portfolio Rebalancing View, research platform; $200M AUM across SG and London desks.",
+    "answer": "At <strong>Morgan Stanley</strong> (Dev Lead, Oct 2020 – Apr 2022) I led development of an <strong>Order Management System</strong> and onboarded <strong>Credit Default Swaps (CDS) and Credit Default Indices (CDX)</strong> to the platform. I also created a Portfolio Rebalancing View for multi-asset teams and led a research platform giving portfolio managers data-driven insights — supporting a <strong>$200M AUM</strong> business across the Singapore IM Trading Desk and London Portfolio Management Desk."
+  },
+  {
+    "id": "credit-suisse",
+    "title": "Credit Suisse — private banking OMS",
+    "from": "CV",
+    "keywords": "credit suisse equity equities private banking oms stp straight through processing trade enrichment core banking suitability 2014 2020",
+    "snippet": "Dev Lead 2014–2020: equity OMS for private banking, STP trade enrichment, HKMA suitability ecosystem; $1M+ saved, $100M+ AUM.",
+    "answer": "At <strong>Credit Suisse</strong> (Dev Lead, 2014 – Oct 2020) I designed and developed the <strong>equity Order Management System</strong> for private banking clients and an <strong>STP system</strong> enriching trades across all asset classes into the core banking system. I built the HKMA investment-suitability regulatory ecosystem from scratch — rule engine, hundreds of rules, milliseconds — and a unified system that saved <strong>$1M+</strong> while supporting <strong>$100M+ AUM</strong>."
+  },
+  {
+    "id": "early-career",
+    "title": "Goldman Sachs & Accenture",
+    "from": "CV",
+    "keywords": "goldman sachs accenture early career started beginning repo trading liquidity payments coupon rewards gambling responsible access control 2010 2013 2014 history",
+    "snippet": "Goldman Sachs (2013–2014): cash payments automation, repo trading. Accenture (2010–2013): rewards, responsible-gambling access control.",
+    "answer": "I started at <strong>Accenture</strong> (2010–2013) building coupon and rewards systems, an access control service for responsible gambling, and horse-gambling configuration systems. Then <strong>Goldman Sachs</strong> (2013–2014): automation for global cash payments in the Liquidity Trade Management System, coupon window enhancements, and a global ecosystem for <strong>repo trading</strong>. That payments-and-trading grounding is where the low-latency, correctness-first instincts come from."
+  },
+  {
+    "id": "engineering",
+    "title": "Engineering stack",
+    "from": "CV",
+    "keywords": "engineering stack languages java python react microservices kubernetes kafka tdd testing backend frontend technologies tools programming code software developer",
+    "snippet": "Java, Python, Flask, microservices, Kafka, Spark, ClickHouse, Kubernetes, AWS, React, TDD, multithreading, low latency.",
+    "answer": "My core stack: <strong>Java and Python</strong>, microservices, Kafka, Spark and ClickHouse for data, <strong>Kubernetes and AWS</strong> for platform, React on the front end, Flask for AI services. Recurring themes across every role: <strong>low latency, multithreading, TDD</strong>, and owning systems end to end — from the rule engine at Credit Suisse to the risk compute engine at Standard Chartered to KnowledgeStore's LangGraph pipeline."
+  },
+  {
+    "id": "entity-resolution",
+    "title": "ML entity resolution",
+    "from": "CV · Standard Chartered",
+    "keywords": "entity resolution extra trees classifier machine learning ml models matching deduplication dedupe data quality classification random forest",
+    "snippet": "Extra Trees Classifier models for advanced entity resolution across risk data at Standard Chartered.",
+    "answer": "Beyond GenAI, I run classical ML in production: at Standard Chartered I implemented <strong>Extra Trees Classifier</strong> models for advanced <strong>entity resolution</strong> — matching and deduplicating entities across risk data so downstream VaR and attribution numbers rest on clean, consistent identities. It's unglamorous, high-leverage work: every risk figure is only as good as the entity graph beneath it."
+  },
+  {
+    "id": "contact",
+    "title": "Contact",
+    "from": "Email · WhatsApp · LinkedIn",
+    "keywords": "contact reach hire hiring connect linkedin github email whatsapp phone talk interview opportunity role job collaborate get in touch",
+    "snippet": "Email or WhatsApp Piyush via the buttons at the top or bottom of this page, or connect on LinkedIn.",
+    "answer": "The fastest way to reach me is the <strong>Email me</strong> or <strong>WhatsApp me</strong> button at the top or bottom of this page — both open with a pre-filled message. You can also connect on <strong>LinkedIn</strong>. If you'd rather read code first, both projects are open source on GitHub: <strong>KnowledgeStore</strong> (piyush-personalProject/faq-rag-assistant), which runs fully offline, and <strong>GreekNN</strong> (piyush-personalProject/greek-nn), the neural-network risk engine."
+  }
+]

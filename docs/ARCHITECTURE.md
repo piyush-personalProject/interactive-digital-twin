@@ -235,7 +235,7 @@ The page states this boundary explicitly ("How this twin is built" comparison ta
 
 ## 9. Testing
 
-`tests/twin.test.js` (Node's built-in test runner, zero dependencies) imports the twin ES modules directly, loads `data/kb.json`, and asserts against the **real** code (v1 extracted the engine script from HTML; v2 modules make that unnecessary). `tests/profile.test.js` adds schema validation for both JSON data files, rendered section order, and shell asset references — 32 tests total:
+`tests/twin.test.js` (Node's built-in test runner, zero dependencies) imports the twin ES modules directly, loads `data/kb.json`, and asserts against the **real** code (v1 extracted the engine script from HTML; v2 modules make that unnecessary). `tests/profile.test.js` adds schema validation for both JSON data files, rendered section order, and shell asset references — 42 tests total:
 
 - KB: 18 chunks, required fields, unique/expected ids; 52 synonym keys.
 - `tokenize` stopword/short-token/hyphen behaviour; `expandTerms` weights (1 / 0.55) and first-wins dedup.
@@ -272,5 +272,52 @@ v1 was one 136,464-byte `index.html`. v2 moves, without rewriting:
 - **CSS** — the three v1 `<style>` blocks split into five files at the original comment boundaries, cascade order preserved. Verified: concatenated v2 CSS is identical to v1's style blocks after stripping comments/whitespace (29,654 normalized chars both sides).
 - **Content** — all personal copy extracted to `data/profile.json`; KB extracted to `data/kb.json`. Verified: visible text extracted from v1 `<body>` vs v2 rendered output is **identical** (954 lines, zero diff). Href inventory matches except the four `<head>` asset links that now live in the shell. Contact hrefs: 4× `mailto:piyushvick@gmail.com`, 4× `wa.me/6587980844` (hero + contact, button + visible text), same as v1.
 - **Engine** — `tokenize/expandTerms/retrieve/rerank/relevancePct/confidencePct` moved verbatim (including phrase bonuses and the first-occurrence-wins synonym-weight nuance, §4.2); grounding/second-chunk/refusal logic extracted from `ask()` into `decide()` with identical thresholds. Verified: 18 probe questions (suggestions, GreekNN/FinBERT, refusal cases, phrase-bonus cases) produce identical ranked chunk order, rerank scores (to 1e-12), grounded/used/confidence outcomes in v1 and v2. Flagship 97%, GreekNN 81%, impact 72%, favourite-food refusal 10% — unchanged.
-- **Tests** — all 23 v1 tests ported (now importing modules directly instead of extracting script from HTML), plus 9 profile/kb schema and rendered-structure tests: **32 passing**, zero dependencies.
+- **Tests** — all 23 v1 tests ported (now importing modules directly instead of extracting script from HTML), plus 9 profile/kb schema and rendered-structure tests: **42 passing** (incl. generator tests), zero dependencies.
 - **Deliberate differences** — (1) `file://` preview no longer works (ES modules + `fetch`); use `npm run serve`. (2) Page renders after two same-origin JSON fetches instead of inline content; a `<noscript>` note and a load-failure message cover the degraded cases. (3) Title/meta description are set from `profile.meta` at runtime (shell carries the same values for first paint/SEO).
+
+## 11. Config-driven generation (`twin.config.json` → `data/*.json`)
+
+Content can be auto-built instead of hand-edited. One user-edited config
+file holds the required URLs/inputs; a zero-dependency Node generator
+normalizes every source into the exact `profile.json`/`kb.json` schemas
+the site already renders. Generation is an offline, owner-run step —
+the published site remains static with no runtime fetching of sources.
+
+```mermaid
+flowchart LR
+    CFG[twin.config.json<br/>URLs + inputs + privacy flags] --> GEN[tools/generate.mjs]
+    GH[GitHub public API<br/>profile, repos, READMEs] --> GEN
+    CV[CV PDF<br/>pdftotext or builtin extractor] --> GEN
+    LI[LinkedIn official export zip / profile PDF<br/>never scraped] --> GEN
+    OLD[existing data/profile.json<br/>editorial fragments preserved] --> GEN
+    GEN --> VAL[validateGenerated<br/>schema + privacy gate]
+    VAL --> PROF[data/profile.json]
+    VAL --> KB[data/kb.json]
+    PROF --> SITE[static site]
+    KB --> SITE
+```
+
+Design points:
+
+- **Modules:** `tools/lib/config.mjs` (validation, GitHub username parsing,
+  deep-merge), `github.mjs` (API fetch + pure normalizers, fixture-tested),
+  `documents.mjs` (PDF text via `pdftotext` or built-in FlateDecode/Tj
+  extractor; CV heuristics; LinkedIn export zip via zlib + CSV parser),
+  `build.mjs` (`buildProfile`/`buildKb`/`validateGenerated`).
+- **Privacy gate:** `contact.email`/`whatsapp` reach the output only when
+  `showEmail`/`showWhatsapp` are explicitly `true`; otherwise placeholders
+  are emitted and the real values appear nowhere (asserted by tests).
+- **Preservation & overrides:** `howBuilt`/`walkthrough` HTML fragments are
+  merge-preserved from the existing `profile.json`; `config.overrides`
+  deep-merges last so manual curation always wins over generation.
+- **Safe writes:** `--dry-run` previews; overwriting requires `--force`
+  and backs up to `data/.backup/<timestamp>/`; `--out <dir>` writes a
+  side-by-side copy for diffing against hand-curated data.
+- **LinkedIn honesty:** there is no public LinkedIn profile API and
+  scraping violates LinkedIn's ToS, so `urls.linkedin` is stored/displayed
+  only. Extraction uses the owner's official data export (zip of CSVs:
+  Positions/Skills/Profile) or profile PDF.
+- **Generated ≠ curated:** stats are mined from CV metrics, skills grouped
+  automatically, KB chunks assembled per project/role/skills/impact/contact
+  with auto keywords. Output is validated structurally and shipped with a
+  human review checklist; editorial quality remains the owner's job.

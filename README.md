@@ -57,16 +57,53 @@ Any static host works (GitHub Pages, Netlify, Cloudflare Pages, S3, …) — dep
 │       ├── rerank.js           # reranking, relevance, confidence
 │       ├── answer.js           # grounding gate (1.7), answer/meta assembly
 │       └── ui.js               # chat UI, pipeline trace, probe buttons
+├── twin.config.json            # USER-EDITED config: URLs/inputs for auto-generation
+├── tools/
+│   ├── generate.mjs            # auto-build data/*.json from twin.config.json
+│   └── lib/                    # config / github / documents / build modules
 ├── data/
-│   ├── profile.json            # ALL personal content (see below)
-│   └── kb.json                 # 18 twin knowledge chunks
+│   ├── profile.json            # ALL personal content (generated or hand-edited)
+│   └── kb.json                 # twin knowledge chunks (generated or hand-curated)
 ├── tests/
 │   ├── twin.test.js            # engine tests (imports modules directly)
-│   └── profile.test.js         # profile/kb schema + rendered structure
+│   ├── profile.test.js         # profile/kb schema + rendered structure
+│   └── generate.test.js        # generator unit tests (fixtures, no network)
 ├── docs/ARCHITECTURE.md
 ├── package.json                # serve/test scripts; zero dependencies
 └── .github/workflows/test.yml  # CI: run tests on push / pull request
 ```
+
+## Auto-build from config
+
+`data/profile.json` and `data/kb.json` can be **auto-generated** from a single user-edited config file, **`twin.config.json`** (repo root), which holds the required URLs and inputs. Edit the config, run the generator, review, publish:
+
+```bash
+# 1. Edit twin.config.json (URLs, CV path, contact privacy flags, featured projects)
+npm run generate:dry     # preview: fetch sources, validate, write nothing
+npm run generate         # write data/profile.json + data/kb.json (backs up previous to data/.backup/)
+npm test                 # schema + engine + generator tests
+npm run serve            # preview locally, ask the twin a few questions
+```
+
+| Config field | Meaning |
+|---|---|
+| `identity.name/headline/location/since/summary` | Who you are; `summary` overrides CV/GitHub text when set |
+| `urls.github` | GitHub profile URL or username — public API: profile, repos, languages/topics/stars, featured READMEs |
+| `urls.linkedin` | LinkedIn URL — **stored and displayed only, never scraped** (no public profile API; scraping violates LinkedIn ToS) |
+| `urls.website` | Optional website/blog URL |
+| `cv.path` / `cv.url` | CV PDF (local path relative to the config file, or URL) — summary, roles, bullets, skills extracted |
+| `linkedinExport.path` | Official LinkedIn data-export `.zip` (Settings → Get a copy of your data) or profile PDF (More → Save to PDF) |
+| `contact.email/whatsapp` + `showEmail/showWhatsapp` | **Privacy gate:** published only when the matching `show*` flag is explicitly `true`; otherwise placeholders are generated and the real values never reach the output |
+| `projects.featured/exclude/maxFeatured` | Featured repo names/URLs (in order); default is top repos by stars/activity |
+| `overrides` | Any `profile.json` fields to deep-merge last — your manual curation always wins |
+
+Safety and honesty notes:
+
+- The generator **refuses to overwrite** existing `data/*.json` without `--force` (`npm run generate` passes it) and backs up previous files to `data/.backup/<timestamp>/`. Use `--out <dir>` for a side-by-side generated copy, `--dry-run` to preview.
+- Editorial HTML fragments (`howBuilt.html`, `walkthrough.html`) are **preserved** from the existing `profile.json` when generating into `data/`; a fresh fork gets generic fragments to replace.
+- Generated copy is a starting point, not finished editorial: stats are mined from CV metrics, skills are grouped automatically, KB answers are assembled from source text. The generator prints a **review checklist** — read every `kb.json` answer before publishing, because the twin quotes them verbatim.
+- CV parsing uses `pdftotext` when installed, else a built-in zero-dependency PDF text extractor (best on text-based PDFs; scanned/image CVs need OCR first). GitHub-only generation needs nothing but Node ≥ 18.
+- GitHub's unauthenticated API is rate-limited (~60 req/hour/IP); if you hit `403 rate limit exceeded`, wait a few minutes and re-run.
 
 ## Make it yours (fork & customize)
 

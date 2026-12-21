@@ -52,7 +52,7 @@
     "eyebrowHtml": "Singapore <span class=\"sep\">/</span> Tech Lead <span class=\"sep\">/</span> Building technology since 2010",
     "headlineHtml": "Piyush Jain <span class=\"thin\">builds <span class=\"accent\">AI</span> for</span> markets<span class=\"accent\">.</span>",
     "roleHtml": "AI engineering meets <em>fintech leadership</em> — RAG systems that check their own answers, and risk platforms that move real money.",
-    "lede": "I lead a market risk team at Standard Chartered across FX, commodities, precious metals and rates — and I build privacy-first GenAI — a self-healing RAG assistant with LangGraph quality gates — plus GreekNN, a neural-network risk engine that turns market news into Greeks impact. Don't take my word for it — ask the demo below.",
+    "lede": "I act as a Principal Engineer at Standard Chartered, building the intraday risk system — and I build privacy-first GenAI — a self-healing RAG assistant with LangGraph quality gates — plus GreekNN, a neural-network risk engine that turns market news into Greeks impact. Don't take my word for it — ask the demo below.",
     "systemCard": {
       "headLeft": "Live on this page",
       "headRight": "RAG PIPELINE",
@@ -159,7 +159,7 @@
         "when": "Apr 2022 — Present",
         "current": true,
         "bulletsHtml": [
-          "Lead the market risk team supporting <strong>FX, commodities, precious metals and rates</strong> desks — hands-on mentorship and end-to-end delivery of complex risk systems.",
+          "Principal Engineer for the market risk platform supporting <strong>FX, commodities, precious metals and rates</strong> desks — hands-on mentorship and end-to-end delivery of complex risk systems.",
           "Designed and built the platform processing <strong>15,000 daily batches</strong> (Spark/Hadoop, migrated to ClickHouse) and the cross-asset <strong>MAS/HKMA</strong> regulatory reporting solution with optimised VaR and risk attribution.",
           "Delivered the in-house risk compute engine: <strong>$2M+ saved</strong> versus vendor products, supporting <strong>$250M AUM</strong>; computation cut from 2 hours to 45 minutes. ML entity resolution with Extra Trees."
         ]

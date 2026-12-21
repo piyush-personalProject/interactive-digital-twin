@@ -5,7 +5,7 @@
     "from": "CV · LinkedIn",
     "keywords": "who piyush jain about profile summary introduction background singapore tech lead biography overview himself",
     "snippet": "Tech Lead in Singapore, building technology since 2010, bridging business and technology across market risk and AI.",
-    "answer": "I'm <strong>Piyush Jain</strong>, a Tech Lead based in Singapore, building technology since 2010. I bridge business and technology — leading teams that deliver scalable, high-performance platforms, currently a market risk team at <strong>Standard Chartered</strong> across FX, commodities, precious metals and rates. Alongside that, I build privacy-first GenAI — <strong>KnowledgeStore</strong>, a self-healing RAG assistant — and <strong>GreekNN</strong>, a neural-network risk engine that turns market news into Greeks impact. My career runs Standard Chartered → Morgan Stanley → Credit Suisse → Goldman Sachs → Accenture."
+    "answer": "I'm <strong>Piyush Jain</strong>, a Tech Lead based in Singapore, building technology since 2010. I bridge business and technology — delivering scalable, high-performance platforms, currently as a Principal Engineer at <strong>Standard Chartered</strong> building the intraday risk system. Alongside that, I build privacy-first GenAI — <strong>KnowledgeStore</strong>, a self-healing RAG assistant — and <strong>GreekNN</strong>, a neural-network risk engine that turns market news into Greeks impact. My career runs Standard Chartered → Morgan Stanley → Credit Suisse → Goldman Sachs → Accenture."
   },
   {
     "id": "self-healing",
@@ -61,7 +61,7 @@
     "from": "CV · Standard Chartered",
     "keywords": "market risk platform intraday ticking front office fx equity precious metals commodities rates batches clickhouse spark hadoop var value at risk attribution desks trading",
     "snippet": "Intraday multi-asset market risk (FX, equity, precious metals); 15,000 daily batches; Spark/Hadoop migrated to ClickHouse; VaR and risk attribution.",
-    "answer": "At Standard Chartered I lead the market risk team for <strong>FX, commodities, precious metals and rates</strong> desks. We built a high-performance platform processing <strong>15,000 daily batches</strong> — originally Spark/Hadoop, later migrated to <strong>ClickHouse</strong> for throughput — alongside intraday multi-asset ticking risk for FX, equity and precious metals. It includes cross-asset <strong>MAS/HKMA regulatory reporting</strong> with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decision-making, plus ladder and horizon reports for the FXO and commodities desks."
+    "answer": "At Standard Chartered I act as a Principal Engineer building the <strong>intraday risk system</strong>. We built a high-performance platform processing <strong>15,000 daily batches</strong> — originally Spark/Hadoop, later migrated to <strong>ClickHouse</strong> for throughput — alongside intraday multi-asset ticking risk for FX, equity and precious metals. It includes cross-asset <strong>MAS/HKMA regulatory reporting</strong> with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decision-making, plus ladder and horizon reports for the FXO and commodities desks."
   },
   {
     "id": "impact",

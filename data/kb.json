@@ -142,5 +142,13 @@
     "keywords": "contact reach hire hiring connect linkedin github email whatsapp phone talk interview opportunity role job collaborate get in touch",
     "snippet": "Email or WhatsApp Piyush via the buttons at the top or bottom of this page, or connect on LinkedIn.",
     "answer": "The fastest way to reach me is the <strong>Email me</strong> or <strong>WhatsApp me</strong> button at the top or bottom of this page — both open with a pre-filled message. You can also connect on <strong>LinkedIn</strong>. If you'd rather read code first, both projects are open source on GitHub: <strong>KnowledgeStore</strong> (piyush-personalProject/faq-rag-assistant), which runs fully offline, and <strong>GreekNN</strong> (piyush-personalProject/greek-nn), the neural-network risk engine."
+  },
+  {
+    "id": "trade-agents",
+    "title": "Trade Research Agents — multi-agent investing",
+    "from": "Projects",
+    "keywords": "trade research agents crewai multi-agent buffett graham dalio lynch swensen simons tiger mcp trading guardrails methodologies debate stock",
+    "snippet": "Six methodology agents research a stock in parallel via Tiger Broker MCP; a trading analyst decides; deterministic guardrails enforce safety.",
+    "answer": "Trade Research Agents is Piyush's end-to-end multi-agent system: six CrewAI research agents — Buffett (value and moat), Graham (DCF intrinsic value), Dalio (all-weather risk), Lynch (earnings/GARP), Swensen (endowment construction), Simons (quant/technical) — research the same stock in parallel using live Tiger Broker MCP tools, return typed briefs (stance, confidence, evidence, risks, stop loss), and a trading analyst produces a buy/sell/hold decision executed in a Tiger paper account via OpenAPI. Safety lives in deterministic code: dry-run by default, order notional cap, mandatory stop loss, leveraged ETF blocklist, local trace logging, 86 tests. It is generic — fork it, edit the YAML prompts, improvise for your own use case. Code: github.com/piyush-personalProject/trade-research-agents"
   }
 ]

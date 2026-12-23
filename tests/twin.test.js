@@ -35,8 +35,8 @@ function renderedPage(){
 
 /* ------------------------------------------------------------------ KB */
 
-test("knowledge base has exactly 18 chunks", () => {
-  assert.equal(KB.length, 18);
+test("knowledge base has exactly 19 chunks", () => {
+  assert.equal(KB.length, 19);
 });
 
 test("every chunk has the required non-empty string fields", () => {
@@ -55,7 +55,7 @@ test("chunk ids are unique and match the expected set", () => {
     "overview", "self-healing", "hybrid-search", "privacy-mcp", "ai-skills",
     "greeknn", "news-risk", "market-risk", "impact", "performance",
     "leadership", "regulatory", "morgan-stanley", "credit-suisse",
-    "early-career", "engineering", "entity-resolution", "contact",
+    "early-career", "engineering", "entity-resolution", "contact", "trade-agents",
   ]);
 });
 

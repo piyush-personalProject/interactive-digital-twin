@@ -37,7 +37,7 @@
     "from": "LinkedIn · CV",
     "keywords": "ai skills artificial intelligence genai generative llm machine learning expertise capabilities rag langgraph embeddings faiss huggingface mcp evaluation what can do",
     "snippet": "RAG architecture, LangGraph, hybrid search, reranking, embeddings, FAISS, MCP, LLM evaluation — plus PyTorch/ONNX neural nets and FinBERT NLP in GreekNN.",
-    "answer": "My AI toolkit centres on <strong>production-grade RAG</strong>: retrieval architecture, <strong>LangGraph</strong> orchestration with quality gates, <strong>hybrid BM25 + FAISS search</strong>, reranking, embeddings and HuggingFace models, <strong>MCP</strong> integration, and LLM evaluation / self-healing loops that regenerate low-faithfulness answers. Beyond GenAI, <strong>GreekNN</strong> applies <strong>PyTorch/ONNX neural networks</strong> to portfolio Greeks and <strong>FinBERT NLP</strong> to market news, and I run classical ML in production — <strong>Extra Trees</strong> entity resolution at Standard Chartered. I build AI the way I build risk systems: privacy-first, measurable, and owned end to end."
+    "answer": "My AI toolkit centres on <strong>production-grade RAG</strong>: retrieval architecture, <strong>LangGraph</strong> orchestration with quality gates, <strong>hybrid BM25 + FAISS search</strong>, reranking, embeddings and HuggingFace models, <strong>MCP</strong> integration, and LLM evaluation / self-healing loops that regenerate low-faithfulness answers. Beyond GenAI, <strong>GreekNN</strong> applies <strong>PyTorch/ONNX neural networks</strong> to portfolio Greeks and <strong>FinBERT NLP</strong> to market news. I build AI the way I build risk systems: privacy-first, measurable, and owned end to end."
   },
   {
     "id": "greeknn",
@@ -59,25 +59,25 @@
     "id": "market-risk",
     "title": "Market risk platform",
     "from": "CV · Standard Chartered",
-    "keywords": "market risk platform intraday ticking front office batches clickhouse spark hadoop var value at risk attribution trading",
-    "snippet": "Intraday market risk system; 15,000 daily batches; Spark/Hadoop migrated to ClickHouse; VaR and risk attribution.",
-    "answer": "At Standard Chartered I act as a Principal Engineer building the <strong>intraday risk system</strong>. We built a high-performance platform processing <strong>15,000 daily batches</strong> — originally Spark/Hadoop, later migrated to <strong>ClickHouse</strong> for throughput — alongside intraday ticking risk. It includes <strong>MAS/HKMA regulatory reporting</strong> with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decision-making, plus ladder and horizon reports."
+    "keywords": "market risk platform intraday ticking front office var value at risk attribution trading",
+    "snippet": "Acting as Principal Engineer for the intraday market risk system at Standard Chartered.",
+    "answer": "At Standard Chartered I act as a <strong>Principal Engineer</strong> for the <strong>intraday market risk system</strong> — hands-on delivery of complex risk systems."
   },
   {
     "id": "impact",
     "title": "Impact & cost savings",
     "from": "CV",
     "keywords": "impact delivered results savings saved money cost vendor million aum business value achievements outcomes roi replaced",
-    "snippet": "$2M+ saved replacing vendor products ($250M AUM supported); $1M+ saved at Credit Suisse ($100M+ AUM); $200M AUM at Morgan Stanley.",
-    "answer": "The headline: an <strong>in-house risk compute engine that saved $2M+</strong> by replacing vendor products, now supporting <strong>$250M AUM</strong> at Standard Chartered. Before that, a unified system at Credit Suisse saved <strong>$1M+</strong> supporting $100M+ AUM, and at Morgan Stanley my platforms supported a <strong>$200M AUM</strong> business across the Singapore IM Trading Desk and London Portfolio Management Desk. I measure engineering in business outcomes, not tickets closed."
+    "snippet": "$1M+ saved at Credit Suisse ($100M+ AUM); $200M AUM at Morgan Stanley.",
+    "answer": "A unified system at Credit Suisse saved <strong>$1M+</strong> supporting $100M+ AUM, and at Morgan Stanley my platforms supported a <strong>$200M AUM</strong> business across the Singapore IM Trading Desk and London Portfolio Management Desk. I measure engineering in business outcomes, not tickets closed."
   },
   {
     "id": "performance",
     "title": "Performance engineering",
     "from": "CV",
     "keywords": "performance faster speed optimisation optimization latency throughput caching threading multithreading aws cloud planning computation hours minutes low latency scale scalable",
-    "snippet": "Computation cut from 2 hours to 45 minutes; platform performance up over 50% via caching, AWS cloud planning and threading.",
-    "answer": "Performance work is a recurring theme: at Standard Chartered I optimised trader workflows through <strong>caching, cloud-based planning on AWS and advanced threading strategies</strong>, improving platform performance by <strong>over 50%</strong> and cutting computation time from <strong>2 hours to 45 minutes</strong>. The batch platform's move from Spark/Hadoop to <strong>ClickHouse</strong> was the same instinct — throughput is a feature when desks are waiting on risk numbers. Low latency and multithreading are core skills on my CV."
+    "snippet": "Performance engineering: caching, threading, low latency and throughput in risk platforms.",
+    "answer": "Performance work is a recurring theme in my risk platforms: <strong>caching, advanced threading strategies and low-latency design</strong> so desks get risk numbers when they need them. Throughput is a feature in market risk. Low latency and multithreading are core skills on my CV."
   },
   {
     "id": "leadership",
@@ -92,8 +92,8 @@
     "title": "Regulatory reporting & rule engines",
     "from": "CV",
     "keywords": "regulatory regulation mas hkma reporting compliance var suitability post-trade rule engine rules milliseconds singapore hong kong authority audit",
-    "snippet": "Cross-asset MAS/HKMA reporting with VaR and attribution; HKMA suitability ecosystem with a rule engine running hundreds of rules in milliseconds.",
-    "answer": "Regulatory systems are a speciality. At Standard Chartered: cross-asset <strong>MAS/HKMA regulatory reporting</strong> with optimised VaR and risk attribution. At Credit Suisse I built a centralised <strong>HKMA post-trade investment suitability</strong> ecosystem from scratch, including an in-house <strong>rule engine executing hundreds of rules in milliseconds</strong>. It's the same discipline I bring to AI: when a regulator — or a quality gate — asks 'prove it', the system has an answer."
+    "snippet": "HKMA suitability ecosystem with a rule engine running hundreds of rules in milliseconds.",
+    "answer": "Regulatory systems are a speciality. At Credit Suisse I built a centralised <strong>HKMA post-trade investment suitability</strong> ecosystem from scratch, including an in-house <strong>rule engine executing hundreds of rules in milliseconds</strong>. It's the same discipline I bring to AI: when a regulator — or a quality gate — asks 'prove it', the system has an answer."
   },
   {
     "id": "morgan-stanley",
@@ -125,15 +125,15 @@
     "from": "CV",
     "keywords": "engineering stack languages java python react microservices kubernetes kafka tdd testing backend frontend technologies tools programming code software developer",
     "snippet": "Java, Python, Flask, microservices, Kafka, Spark, ClickHouse, Kubernetes, AWS, React, TDD, multithreading, low latency.",
-    "answer": "My core stack: <strong>Java and Python</strong>, microservices, Kafka, Spark and ClickHouse for data, <strong>Kubernetes and AWS</strong> for platform, React on the front end, Flask for AI services. Recurring themes across every role: <strong>low latency, multithreading, TDD</strong>, and owning systems end to end — from the rule engine at Credit Suisse to the risk compute engine at Standard Chartered to KnowledgeStore's LangGraph pipeline."
+    "answer": "My core stack: <strong>Java and Python</strong>, microservices, Kafka, Spark and ClickHouse for data, <strong>Kubernetes and AWS</strong> for platform, React on the front end, Flask for AI services. Recurring themes across every role: <strong>low latency, multithreading, TDD</strong>, and owning systems end to end — from the rule engine at Credit Suisse to KnowledgeStore's LangGraph pipeline."
   },
   {
     "id": "entity-resolution",
     "title": "ML entity resolution",
-    "from": "CV · Standard Chartered",
+    "from": "CV",
     "keywords": "entity resolution extra trees classifier machine learning ml models matching deduplication dedupe data quality classification random forest",
-    "snippet": "Extra Trees Classifier models for advanced entity resolution across risk data at Standard Chartered.",
-    "answer": "Beyond GenAI, I run classical ML in production: at Standard Chartered I implemented <strong>Extra Trees Classifier</strong> models for advanced <strong>entity resolution</strong> — matching and deduplicating entities across risk data so downstream VaR and attribution numbers rest on clean, consistent identities. It's unglamorous, high-leverage work: every risk figure is only as good as the entity graph beneath it."
+    "snippet": "Extra Trees Classifier models for advanced entity resolution across risk data.",
+    "answer": "Beyond GenAI, I run classical ML in production: <strong>Extra Trees Classifier</strong> models for advanced <strong>entity resolution</strong> — matching and deduplicating entities across risk data so downstream risk numbers rest on clean, consistent identities. It's unglamorous, high-leverage work: every risk figure is only as good as the entity graph beneath it."
   },
   {
     "id": "contact",

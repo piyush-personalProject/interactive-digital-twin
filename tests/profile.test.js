@@ -61,8 +61,11 @@ test("Standard Chartered experience uses Principal Engineer intraday wording", (
   assert.equal(role.when, "Apr 2022 — Present");
   assert.ok(role.bulletsHtml[0].includes(
     "Acting as Principal Engineer for the intraday market risk system"));
+  assert.equal(role.bulletsHtml.length, 1);
   assert.ok(!JSON.stringify(role).includes("precious metals"));
   assert.ok(!JSON.stringify(role).includes("desks"));
+  assert.ok(!JSON.stringify(role).includes("15,000"));
+  assert.ok(!JSON.stringify(role).includes("$2M"));
 });
 
 test("projects and skills are complete", () => {

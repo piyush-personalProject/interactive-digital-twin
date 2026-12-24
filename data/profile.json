@@ -155,11 +155,11 @@
     "roles": [
       {
         "company": "Standard Chartered",
-        "title": "Tech Lead · Singapore",
+        "title": "Principal Engineer · Singapore",
         "when": "Apr 2022 — Present",
         "current": true,
         "bulletsHtml": [
-          "Principal Engineer for the market risk platform supporting <strong>FX, commodities, precious metals and rates</strong> desks — hands-on mentorship and end-to-end delivery of complex risk systems.",
+          "Acting as Principal Engineer for the intraday market risk system — hands-on delivery of complex risk systems.",
           "Designed and built the platform processing <strong>15,000 daily batches</strong> (Spark/Hadoop, migrated to ClickHouse) and the cross-asset <strong>MAS/HKMA</strong> regulatory reporting solution with optimised VaR and risk attribution.",
           "Delivered the in-house risk compute engine: <strong>$2M+ saved</strong> versus vendor products, supporting <strong>$250M AUM</strong>; computation cut from 2 hours to 45 minutes. ML entity resolution with Extra Trees."
         ]

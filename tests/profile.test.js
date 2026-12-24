@@ -54,6 +54,17 @@ test("experience roles are complete and ordered newest-first as authored", () =>
   assert.equal(profile.experience.roles[0].current, true);
 });
 
+test("Standard Chartered experience uses Principal Engineer intraday wording", () => {
+  const role = profile.experience.roles[0];
+  assert.equal(role.company, "Standard Chartered");
+  assert.equal(role.title, "Principal Engineer · Singapore");
+  assert.equal(role.when, "Apr 2022 — Present");
+  assert.ok(role.bulletsHtml[0].includes(
+    "Acting as Principal Engineer for the intraday market risk system"));
+  assert.ok(!JSON.stringify(role).includes("precious metals"));
+  assert.ok(!JSON.stringify(role).includes("desks"));
+});
+
 test("projects and skills are complete", () => {
   assert.equal(profile.projects.articlesHtml.length, 3);
   assert.ok(profile.projects.articlesHtml.every((a) => a.includes("<article")));

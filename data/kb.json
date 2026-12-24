@@ -4,8 +4,8 @@
     "title": "Who Piyush is",
     "from": "CV · LinkedIn",
     "keywords": "who piyush jain about profile summary introduction background singapore tech lead biography overview himself",
-    "snippet": "Tech Lead in Singapore, building technology since 2010, bridging business and technology across market risk and AI.",
-    "answer": "I'm <strong>Piyush Jain</strong>, a Tech Lead based in Singapore, building technology since 2010. I bridge business and technology — delivering scalable, high-performance platforms, currently as a Principal Engineer at <strong>Standard Chartered</strong> building the intraday risk system. Alongside that, I build privacy-first GenAI — <strong>KnowledgeStore</strong>, a self-healing RAG assistant — and <strong>GreekNN</strong>, a neural-network risk engine that turns market news into Greeks impact. My career runs Standard Chartered → Morgan Stanley → Credit Suisse → Goldman Sachs → Accenture."
+    "snippet": "Principal Engineer in Singapore, building technology since 2010, bridging business and technology across market risk and AI.",
+    "answer": "I'm <strong>Piyush Jain</strong>, a Principal Engineer based in Singapore, building technology since 2010. I bridge business and technology — delivering scalable, high-performance platforms, currently as a Principal Engineer at <strong>Standard Chartered</strong> building the intraday risk system. Alongside that, I build privacy-first GenAI — <strong>KnowledgeStore</strong>, a self-healing RAG assistant — and <strong>GreekNN</strong>, a neural-network risk engine that turns market news into Greeks impact. My career runs Standard Chartered → Morgan Stanley → Credit Suisse → Goldman Sachs → Accenture."
   },
   {
     "id": "self-healing",
@@ -59,9 +59,9 @@
     "id": "market-risk",
     "title": "Market risk platform",
     "from": "CV · Standard Chartered",
-    "keywords": "market risk platform intraday ticking front office fx equity precious metals commodities rates batches clickhouse spark hadoop var value at risk attribution desks trading",
-    "snippet": "Intraday multi-asset market risk (FX, equity, precious metals); 15,000 daily batches; Spark/Hadoop migrated to ClickHouse; VaR and risk attribution.",
-    "answer": "At Standard Chartered I act as a Principal Engineer building the <strong>intraday risk system</strong>. We built a high-performance platform processing <strong>15,000 daily batches</strong> — originally Spark/Hadoop, later migrated to <strong>ClickHouse</strong> for throughput — alongside intraday multi-asset ticking risk for FX, equity and precious metals. It includes cross-asset <strong>MAS/HKMA regulatory reporting</strong> with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decision-making, plus ladder and horizon reports for the FXO and commodities desks."
+    "keywords": "market risk platform intraday ticking front office batches clickhouse spark hadoop var value at risk attribution trading",
+    "snippet": "Intraday market risk system; 15,000 daily batches; Spark/Hadoop migrated to ClickHouse; VaR and risk attribution.",
+    "answer": "At Standard Chartered I act as a Principal Engineer building the <strong>intraday risk system</strong>. We built a high-performance platform processing <strong>15,000 daily batches</strong> — originally Spark/Hadoop, later migrated to <strong>ClickHouse</strong> for throughput — alongside intraday ticking risk. It includes <strong>MAS/HKMA regulatory reporting</strong> with optimised Value-at-Risk (VaR) and risk attribution for real-time operational decision-making, plus ladder and horizon reports."
   },
   {
     "id": "impact",
@@ -84,8 +84,8 @@
     "title": "Leadership & mentoring",
     "from": "CV",
     "keywords": "lead leadership lead teams manage management mentoring mentor team development people hiring strategy stakeholders business bridging delivery ownership culture",
-    "snippet": "Tech Lead managing high-performing teams, hands-on mentorship, end-to-end delivery, bridging business and technology.",
-    "answer": "I lead the way I was led at my best: <strong>hands-on</strong>. As Tech Lead at Standard Chartered I manage a market risk team with direct mentorship and end-to-end ownership of complex system delivery — architecture, build, and the trader and regulator conversations around it. My CV summary puts it plainly: bridging business and technology through strategic leadership and collaborative team development. Mentoring and team development are listed skills, not afterthoughts — I've been a Dev Lead or Tech Lead continuously since Credit Suisse in 2014."
+    "snippet": "Hands-on mentorship, end-to-end delivery, bridging business and technology.",
+    "answer": "I lead the way I was led at my best: <strong>hands-on</strong>. Acting as Principal Engineer for the intraday market risk system at Standard Chartered, I bring direct mentorship and end-to-end ownership of complex system delivery — architecture, build, and the trader and regulator conversations around it. My CV summary puts it plainly: bridging business and technology through strategic leadership and collaborative team development. Mentoring and team development are listed skills, not afterthoughts — I've been a Dev Lead or Tech Lead continuously since Credit Suisse in 2014."
   },
   {
     "id": "regulatory",

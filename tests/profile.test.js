@@ -69,7 +69,7 @@ test("Standard Chartered experience uses Principal Engineer intraday wording", (
 });
 
 test("projects and skills are complete", () => {
-  assert.equal(profile.projects.articlesHtml.length, 3);
+  assert.equal(profile.projects.articlesHtml.length, 4);
   assert.ok(profile.projects.articlesHtml.every((a) => a.includes("<article")));
   assert.ok(isNonEmptyString(profile.projects.miniProjectHtml));
   assert.equal(profile.skills.rows.length, 4);

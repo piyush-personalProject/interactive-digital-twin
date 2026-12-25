@@ -150,5 +150,13 @@
     "keywords": "trade research agents crewai multi-agent buffett graham dalio lynch swensen simons tiger mcp trading guardrails methodologies debate stock",
     "snippet": "Six methodology agents research a stock in parallel via Tiger Broker MCP; a trading analyst decides; deterministic guardrails enforce safety.",
     "answer": "Trade Research Agents is Piyush's end-to-end multi-agent system: six CrewAI research agents — Buffett (value and moat), Graham (DCF intrinsic value), Dalio (all-weather risk), Lynch (earnings/GARP), Swensen (endowment construction), Simons (quant/technical) — research the same stock in parallel using live Tiger Broker MCP tools, return typed briefs (stance, confidence, evidence, risks, stop loss), and a trading analyst produces a buy/sell/hold decision executed in a Tiger paper account via OpenAPI. Safety lives in deterministic code: dry-run by default, order notional cap, mandatory stop loss, leveraged ETF blocklist, local trace logging, 86 tests. It is generic — fork it, edit the YAML prompts, improvise for your own use case. Code: github.com/piyush-personalProject/trade-research-agents"
+  },
+  {
+    "id": "ring-buffer",
+    "title": "Lock-Free SPSC Ring Buffer — C++20",
+    "from": "Projects",
+    "keywords": "ring buffer spsc lock-free lock free c++ cpp20 atomics acquire release memory ordering cache line false sharing low latency market data pnl consumer benchmark mutex java python googletest concurrency producer consumer",
+    "snippet": "Fixed-capacity lock-free SPSC ring buffer in C++20: market ticks to a Portfolio PnL consumer, acquire/release atomics, cache-line padding, 24 GoogleTest tests.",
+    "answer": "The <strong>Lock-Free SPSC Ring Buffer</strong> is Piyush's modern C++20 low-latency project: a fixed-capacity single-producer/single-consumer FIFO using monotonic head/tail counters and <strong>acquire/release atomics</strong> — no locks, no allocation in the hot path. Market ticks flow through it to a <strong>Portfolio PnL consumer</strong> producing mark-to-market and unrealised PnL snapshots. Producer/consumer cursors are <strong>cache-line separated</strong> by default, with a compile-time switch that deliberately packs them together to measure false sharing. It ships with <strong>24 GoogleTest tests</strong> (FIFO, wraparound, full/empty, move-only types, a 10-million-tick stress test) and benchmarks versus mutex queues plus a Java/Python harness, with the queue-residence latency methodology documented honestly. Code: github.com/piyush-personalProject/ring_buffer"
   }
 ]

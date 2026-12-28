@@ -158,5 +158,13 @@
     "keywords": "ring buffer spsc lock-free lock free c++ cpp20 atomics acquire release memory ordering cache line false sharing low latency market data pnl consumer benchmark mutex java python googletest concurrency producer consumer",
     "snippet": "Fixed-capacity lock-free SPSC ring buffer in C++20: market ticks to a Portfolio PnL consumer, acquire/release atomics, cache-line padding, 24 GoogleTest tests.",
     "answer": "The <strong>Lock-Free SPSC Ring Buffer</strong> is Piyush's modern C++20 low-latency project: a fixed-capacity single-producer/single-consumer FIFO using monotonic head/tail counters and <strong>acquire/release atomics</strong> — no locks, no allocation in the hot path. Market ticks flow through it to a <strong>Portfolio PnL consumer</strong> producing mark-to-market and unrealised PnL snapshots. Producer/consumer cursors are <strong>cache-line separated</strong> by default, with a compile-time switch that deliberately packs them together to measure false sharing. It ships with <strong>24 GoogleTest tests</strong> (FIFO, wraparound, full/empty, move-only types, a 10-million-tick stress test) and benchmarks versus mutex queues plus a Java/Python harness, with the queue-residence latency methodology documented honestly. Code: github.com/piyush-personalProject/ring_buffer"
+  },
+  {
+    "id": "options-strategy-engine",
+    "title": "Options Strategy Engine — pure quant, no AI",
+    "from": "Projects",
+    "keywords": "options strategy engine pure quant no ai greeks delta gamma vega theta scanner analyzer benchmark cohort hedge advisor iron condor straddle strangle bull call spread bear put spread cpp c++20",
+    "snippet": "Pure-quant C++20 options engine: Scanner, Analyzer, Benchmark, Cohort and Hedge Advisor with exact defined-risk strategies and conservative PnL.",
+    "answer": "Options Strategy Engine is Piyush's pure-quant C++20 project with no AI decision layer. Ticker in, view decided from trend, SMA, RSI, realized volatility, ATM IV, skew and option-chain data. Workflow: Scanner ranks activity, Analyzer recommends exact defined-risk strategies such as Bull Call Spread, Bear Put Spread, Straddle, Strangle or Iron Condor, Benchmark freezes the entry recommendation and marks the same legs later, Cohort repeats frozen rules across tickers and entry dates, and Hedge Advisor converts Greeks into delta hedge, gamma rebalance and vega/theta actions. Confidence is heuristic rule strength, not win probability. Conservative PnL crosses bid/ask and subtracts fees. Data modes include DoltHub EOD, MarketData delayed/historical, Tiger live local read-only and manual override. Simulation only, not financial advice. Code: github.com/piyush-personalProject/options-strategy-engine"
   }
 ]

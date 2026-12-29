@@ -26,11 +26,11 @@ async function main(){
     renderHero(profile) +
     "<main>" +
       renderAsk(profile) +
-      profile.howBuilt.html +
-      profile.walkthrough.html +
       renderExperience(profile) +
       renderProjects(profile) +
       renderSkills(profile) +
+      profile.howBuilt.html +
+      profile.walkthrough.html +
       renderContact(profile) +
     "</main>" +
     renderFooter(profile);

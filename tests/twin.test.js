@@ -29,8 +29,8 @@ function decideQ(question){
 }
 function renderedPage(){
   return renderNav(profile) + renderHero(profile) + renderAsk(profile) +
-    profile.howBuilt.html + profile.walkthrough.html + renderExperience(profile) +
-    renderProjects(profile) + renderSkills(profile) + renderContact(profile) + renderFooter(profile);
+    renderExperience(profile) + renderProjects(profile) + renderSkills(profile) +
+    profile.howBuilt.html + profile.walkthrough.html + renderContact(profile) + renderFooter(profile);
 }
 
 /* ------------------------------------------------------------------ KB */

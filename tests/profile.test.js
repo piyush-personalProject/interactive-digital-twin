@@ -101,12 +101,12 @@ test("kb.json chunks conform to the twin schema", () => {
   }
 });
 
-test("rendered sections appear in v1 order", () => {
+test("rendered sections appear with how-built last before contact", () => {
   const page = renderNav(profile) + renderHero(profile) + renderAsk(profile) +
-    profile.howBuilt.html + profile.walkthrough.html + renderExperience(profile) +
-    renderProjects(profile) + renderSkills(profile) + renderContact(profile) + renderFooter(profile);
-  const order = ['id="top"','id="ask"','id="how-built"','id="code-walkthrough"',
-                 'id="experience"','id="projects"','id="skills"','id="contact"'];
+    renderExperience(profile) + renderProjects(profile) + renderSkills(profile) +
+    profile.howBuilt.html + profile.walkthrough.html + renderContact(profile) + renderFooter(profile);
+  const order = ['id="top"','id="ask"','id="experience"','id="projects"','id="skills"',
+                 'id="how-built"','id="code-walkthrough"','id="contact"'];
   let last = -1;
   for (const marker of order) {
     const idx = page.indexOf(marker);

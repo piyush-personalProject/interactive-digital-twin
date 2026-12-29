@@ -28,14 +28,6 @@
       "href": "#ask"
     },
     {
-      "label": "How it's built",
-      "href": "#how-built"
-    },
-    {
-      "label": "Code",
-      "href": "#code-walkthrough"
-    },
-    {
       "label": "Experience",
       "href": "#experience"
     },
@@ -46,6 +38,14 @@
     {
       "label": "Skills",
       "href": "#skills"
+    },
+    {
+      "label": "How it's built",
+      "href": "#how-built"
+    },
+    {
+      "label": "Code",
+      "href": "#code-walkthrough"
     }
   ],
   "hero": {

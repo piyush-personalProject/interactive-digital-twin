@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-label="Ring buffer benchmark chart">
+<rect width="100%" height="100%" fill="white"/>
+<text x="700" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#111827">Lock-Free SPSC Ring Buffer Benchmark — C++ vs Java vs Python</text>
+<text x="365.0" y="82" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700">Throughput (higher is better)</text>
+<line x1="70" y1="500.0" x2="660" y2="500.0" stroke="#e5e7eb"/><text x="62" y="504.0" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">0</text>
+<line x1="70" y1="388.57142857142856" x2="660" y2="388.57142857142856" stroke="#e5e7eb"/><text x="62" y="392.57142857142856" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">20</text>
+<line x1="70" y1="277.14285714285717" x2="660" y2="277.14285714285717" stroke="#e5e7eb"/><text x="62" y="281.14285714285717" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">40</text>
+<line x1="70" y1="165.71428571428572" x2="660" y2="165.71428571428572" stroke="#e5e7eb"/><text x="62" y="169.71428571428572" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">60</text>
+<rect x="80.0" y="193.90571428571428" width="64.28571428571429" height="306.0942857142857" fill="#0f766e"/><text x="112.14285714285714" y="186.90571428571428" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">54.94</text>
+<text x="112.14285714285714" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ ring</text>
+<text x="112.14285714285714" y="538" text-anchor="middle" font-family="Arial" font-size="12">padded</text>
+<rect x="164.28571428571428" y="137.85714285714283" width="64.28571428571429" height="362.14285714285717" fill="#94a3b8"/><text x="196.42857142857142" y="130.85714285714283" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">65.00</text>
+<text x="196.42857142857142" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ ring</text>
+<text x="196.42857142857142" y="538" text-anchor="middle" font-family="Arial" font-size="12">unpadded</text>
+<rect x="248.57142857142858" y="352.19" width="64.28571428571429" height="147.81" fill="#2563eb"/><text x="280.7142857142857" y="345.19" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">26.53</text>
+<text x="280.7142857142857" y="522" text-anchor="middle" font-family="Arial" font-size="12">Java ring</text>
+<text x="280.7142857142857" y="538" text-anchor="middle" font-family="Arial" font-size="12">padded</text>
+<rect x="332.8571428571429" y="467.57428571428574" width="64.28571428571429" height="32.425714285714285" fill="#93c5fd"/><text x="365.00000000000006" y="460.57428571428574" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">5.82</text>
+<text x="365.00000000000006" y="522" text-anchor="middle" font-family="Arial" font-size="12">Java mutex</text>
+<text x="365.00000000000006" y="538" text-anchor="middle" font-family="Arial" font-size="12"></text>
+<rect x="417.14285714285717" y="476.7114285714286" width="64.28571428571429" height="23.288571428571426" fill="#f59e0b"/><text x="449.28571428571433" y="469.7114285714286" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">4.18</text>
+<text x="449.28571428571433" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ mutex</text>
+<text x="449.28571428571433" y="538" text-anchor="middle" font-family="Arial" font-size="12">spin</text>
+<rect x="501.42857142857144" y="476.8228571428571" width="64.28571428571429" height="23.177142857142858" fill="#fbbf24"/><text x="533.5714285714286" y="469.8228571428571" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">4.16</text>
+<text x="533.5714285714286" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ mutex</text>
+<text x="533.5714285714286" y="538" text-anchor="middle" font-family="Arial" font-size="12">blocking</text>
+<rect x="585.7142857142858" y="499.4428571428571" width="64.28571428571429" height="0.5571428571428572" fill="#a78bfa"/><text x="617.8571428571429" y="492.4428571428571" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700">0.10</text>
+<text x="617.8571428571429" y="522" text-anchor="middle" font-family="Arial" font-size="12">Python mutex</text>
+<text x="617.8571428571429" y="538" text-anchor="middle" font-family="Arial" font-size="12"></text>
+<text x="25" y="305.0" transform="rotate(-90 25 305.0)" text-anchor="middle" font-family="Arial" font-size="14">Million messages / sec</text>
+<text x="1035.0" y="82" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700">p50 queue-residence (lower is better, log)</text>
+<line x1="740" y1="454.45226987221713" x2="1330" y2="454.45226987221713" stroke="#e5e7eb"/><text x="732" y="458.45226987221713" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">1</text>
+<line x1="740" y1="367.3427238466606" x2="1330" y2="367.3427238466606" stroke="#e5e7eb"/><text x="732" y="371.3427238466606" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">10</text>
+<line x1="740" y1="280.23317782110405" x2="1330" y2="280.23317782110405" stroke="#e5e7eb"/><text x="732" y="284.23317782110405" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">100</text>
+<line x1="740" y1="193.1236317955475" x2="1330" y2="193.1236317955475" stroke="#e5e7eb"/><text x="732" y="197.1236317955475" text-anchor="end" font-family="Arial" font-size="13" fill="#475569">1000</text>
+<rect x="750.0" y="475.7179003680099" width="64.28571428571429" height="24.282099631990086" fill="#0f766e"/><text x="782.1428571428571" y="468.7179003680099" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">0.57 µs</text>
+<text x="782.1428571428571" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ ring</text>
+<text x="782.1428571428571" y="538" text-anchor="middle" font-family="Arial" font-size="12">padded</text>
+<rect x="834.2857142857143" y="285.50162826878255" width="64.28571428571429" height="214.49837173121745" fill="#94a3b8"/><text x="866.4285714285714" y="278.50162826878255" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">87 µs</text>
+<text x="866.4285714285714" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ ring</text>
+<text x="866.4285714285714" y="538" text-anchor="middle" font-family="Arial" font-size="12">unpadded</text>
+<rect x="918.5714285714286" y="296.39658244186205" width="64.28571428571429" height="203.60341755813792" fill="#2563eb"/><text x="950.7142857142857" y="289.39658244186205" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">65.23 µs</text>
+<text x="950.7142857142857" y="522" text-anchor="middle" font-family="Arial" font-size="12">Java ring</text>
+<text x="950.7142857142857" y="538" text-anchor="middle" font-family="Arial" font-size="12">padded</text>
+<rect x="1002.8571428571429" y="286.83818333688663" width="64.28571428571429" height="213.16181666311337" fill="#93c5fd"/><text x="1035.0" y="279.83818333688663" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">83.98 µs</text>
+<text x="1035.0" y="522" text-anchor="middle" font-family="Arial" font-size="12">Java mutex</text>
+<text x="1035.0" y="538" text-anchor="middle" font-family="Arial" font-size="12"></text>
+<rect x="1087.142857142857" y="285.4625127783153" width="64.28571428571429" height="214.53748722168476" fill="#f59e0b"/><text x="1119.2857142857142" y="278.4625127783153" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">87.09 µs</text>
+<text x="1119.2857142857142" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ mutex</text>
+<text x="1119.2857142857142" y="538" text-anchor="middle" font-family="Arial" font-size="12">spin</text>
+<rect x="1171.4285714285716" y="268.04563281459" width="64.28571428571429" height="231.95436718540995" fill="#fbbf24"/><text x="1203.5714285714287" y="261.04563281459" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">138.01 µs</text>
+<text x="1203.5714285714287" y="522" text-anchor="middle" font-family="Arial" font-size="12">C++ mutex</text>
+<text x="1203.5714285714287" y="538" text-anchor="middle" font-family="Arial" font-size="12">blocking</text>
+<rect x="1255.7142857142858" y="146.638392098971" width="64.28571428571429" height="353.361607901029" fill="#a78bfa"/><text x="1287.857142857143" y="139.638392098971" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700">3416.97 µs</text>
+<text x="1287.857142857143" y="522" text-anchor="middle" font-family="Arial" font-size="12">Python mutex</text>
+<text x="1287.857142857143" y="538" text-anchor="middle" font-family="Arial" font-size="12"></text>
+<text x="695" y="305.0" transform="rotate(-90 695 305.0)" text-anchor="middle" font-family="Arial" font-size="14">Microseconds, log scale</text>
+<text x="700" y="585" text-anchor="middle" font-family="Arial" font-size="14" fill="#475569">1M messages/trial, median of 3, capacity 1024, 1 producer + 1 consumer, saturated unthrottled load, unpinned laptop.</text>
+<text x="700" y="607" text-anchor="middle" font-family="Arial" font-size="14" fill="#475569">Latency = queue-residence under saturation, not per-operation push/pop.</text></svg>
